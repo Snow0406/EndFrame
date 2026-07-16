@@ -1,0 +1,1789 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="181" result="Passed" total="181" passed="181" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-07-16 12:27:51Z" end-time="2026-07-16 12:28:18Z" duration="26.4851734">
+  <test-suite type="TestSuite" id="1209" name="EndFrame" fullname="EndFrame" runstate="Runnable" testcasecount="181" result="Passed" start-time="2026-07-16 12:27:51Z" end-time="2026-07-16 12:28:18Z" duration="26.485173" total="181" passed="181" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1039" name="EndFrame.Core.Performance.dll" fullname="D:/Project/Unity/EndFrame/Library/ScriptAssemblies/EndFrame.Core.Performance.dll" runstate="Runnable" testcasecount="34" result="Passed" start-time="2026-07-16 12:27:51Z" end-time="2026-07-16 12:28:18Z" duration="26.321988" total="34" passed="34" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="26900" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1040" name="EndFrame" fullname="EndFrame" runstate="Runnable" testcasecount="34" result="Passed" start-time="2026-07-16 12:27:51Z" end-time="2026-07-16 12:28:18Z" duration="26.319213" total="34" passed="34" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1041" name="Core" fullname="EndFrame.Core" runstate="Runnable" testcasecount="34" result="Passed" start-time="2026-07-16 12:27:51Z" end-time="2026-07-16 12:28:18Z" duration="26.317302" total="34" passed="34" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1042" name="Performance" fullname="EndFrame.Core.Performance" runstate="Runnable" testcasecount="34" result="Passed" start-time="2026-07-16 12:27:51Z" end-time="2026-07-16 12:28:18Z" duration="26.315138" total="34" passed="34" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="ArchECSBenchmarks" fullname="EndFrame.Core.Performance.ArchECSBenchmarks" classname="EndFrame.Core.Performance.ArchECSBenchmarks" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-07-16 12:27:51Z" end-time="2026-07-16 12:27:57Z" duration="5.796794" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1007" name="Arch_AddComponent_100K" fullname="EndFrame.Core.Performance.ArchECSBenchmarks.Arch_AddComponent_100K" methodname="Arch_AddComponent_100K" classname="EndFrame.Core.Performance.ArchECSBenchmarks" runstate="Runnable" seed="467915773" result="Passed" start-time="2026-07-16 12:27:51Z" end-time="2026-07-16 12:27:52Z" duration="0.486738" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Arch_AddComponent in Milliseconds
+Min:		28.93 ms
+Median:		29.26 ms
+Max:		34.29 ms
+Avg:		30.27 ms
+StdDev:		2.03 ms
+SampleCount:	5
+Sum:		151.34 ms
+First samples:	▁▁█▁▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ArchECSBenchmarks.Arch_AddComponent_100K","ClassName":"EndFrame.Core.Performance.ArchECSBenchmarks","MethodName":"Arch_AddComponent_100K","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Arch_AddComponent","Unit":2,"IncreaseIsBetter":false,"Samples":[28.925399999999997,29.170599999999994,34.2877,29.255899999999998,29.695600000000014],"Min":28.925399999999997,"Max":34.2877,"Median":29.255899999999998,"Average":30.267039999999999,"StandardDeviation":2.0256768336533854,"Sum":151.3352}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":1784204867661,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":144,"Fullscreen":false,"Vsync":0,"AntiAliasing":0,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"GpuSkinning":true,"Platform":"WindowsEditor","ColorSpace":"Linear","AnisotropicFiltering":"ForceEnable","BlendWeights":"FourBones","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26100)","DeviceModel":"To Be Filled By O.E.M. (To Be Filled By O.E.M.)","DeviceName":"DESKTOP-IFFG5G3","ProcessorType":"AMD Ryzen 7 5800X 8-Core Processor ","ProcessorCount":16,"GraphicsDeviceName":"NVIDIA GeForce RTX 3060","SystemMemorySizeMB":32694},"Editor":{"Version":"6000.3.6f1","Branch":"6000.3/respin/6000.3.6f1-732c1ec89f18","Changeset":"bbb010bdb8a3","Date":1769498101},"Dependencies":["com.unity.ai.navigation@2.0.9","com.unity.collab-proxy@2.11.2","com.unity.ide.rider@3.0.38","com.unity.ide.visualstudio@2.0.26","com.unity.inputsystem@1.18.0","com.unity.multiplayer.center@1.0.1","com.unity.render-pipelines.universal@17.3.0","com.unity.test-framework@1.6.0","com.unity.timeline@1.8.10","com.unity.ugui@2.0.0","com.unity.visualscripting@1.9.9","com.unity.modules.accessibility@1.0.0","com.unity.modules.adaptiveperformance@1.0.0","com.unity.modules.ai@1.0.0","com.unity.modules.androidjni@1.0.0","com.unity.modules.animation@1.0.0","com.unity.modules.assetbundle@1.0.0","com.unity.modules.audio@1.0.0","com.unity.modules.cloth@1.0.0","com.unity.modules.director@1.0.0","com.unity.modules.imageconversion@1.0.0","com.unity.modules.imgui@1.0.0","com.unity.modules.jsonserialize@1.0.0","com.unity.modules.particlesystem@1.0.0","com.unity.modules.physics@1.0.0","com.unity.modules.physics2d@1.0.0","com.unity.modules.screencapture@1.0.0","com.unity.modules.terrain@1.0.0","com.unity.modules.terrainphysics@1.0.0","com.unity.modules.tilemap@1.0.0","com.unity.modules.ui@1.0.0","com.unity.modules.uielements@1.0.0","com.unity.modules.umbra@1.0.0","com.unity.modules.unityanalytics@1.0.0","com.unity.modules.unitywebrequest@1.0.0","com.unity.modules.unitywebrequestassetbundle@1.0.0","com.unity.modules.unitywebrequestaudio@1.0.0","com.unity.modules.unitywebrequesttexture@1.0.0","com.unity.modules.unitywebrequestwww@1.0.0","com.unity.modules.vectorgraphics@1.0.0","com.unity.modules.vehicles@1.0.0","com.unity.modules.video@1.0.0","com.unity.modules.vr@1.0.0","com.unity.modules.wind@1.0.0","com.unity.modules.xr@1.0.0","com.endframe.core@0.1.0","com.leopotam.ecslite@2025.4.22","com.unity.collections@2.6.2","com.unity.mathematics@1.3.3","com.unity.burst@1.8.27","com.unity.modules.subsystems@1.0.0","com.unity.modules.hierarchycore@1.0.0","com.unity.ext.nunit@2.0.5","com.unity.render-pipelines.core@17.3.0","com.unity.shadergraph@17.3.0","com.unity.render-pipelines.universal-config@17.0.3","com.unity.nuget.mono-cecil@1.11.6","com.unity.test-framework.performance@3.2.0","com.unity.searcher@4.9.4"],"Results":[]}
+]]></output>
+              </test-case>
+              <test-case id="1002" name="Arch_CreateEntity_1M_OneComponent" fullname="EndFrame.Core.Performance.ArchECSBenchmarks.Arch_CreateEntity_1M_OneComponent" methodname="Arch_CreateEntity_1M_OneComponent" classname="EndFrame.Core.Performance.ArchECSBenchmarks" runstate="Runnable" seed="674667904" result="Passed" start-time="2026-07-16 12:27:52Z" end-time="2026-07-16 12:27:53Z" duration="1.344736" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Arch_CreateEntity_1C in Milliseconds
+Min:		120.86 ms
+Median:		170.50 ms
+Max:		284.69 ms
+Avg:		188.25 ms
+StdDev:		60.69 ms
+SampleCount:	5
+Sum:		941.23 ms
+First samples:	▃▁▆█▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ArchECSBenchmarks.Arch_CreateEntity_1M_OneComponent","ClassName":"EndFrame.Core.Performance.ArchECSBenchmarks","MethodName":"Arch_CreateEntity_1M_OneComponent","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Arch_CreateEntity_1C","Unit":2,"IncreaseIsBetter":false,"Samples":[170.4975,120.86400000000003,228.4033,284.6876,136.77409999999998],"Min":120.86400000000003,"Max":284.6876,"Median":170.4975,"Average":188.2453,"StandardDeviation":60.69314725281594,"Sum":941.2265}]}
+]]></output>
+              </test-case>
+              <test-case id="1003" name="Arch_CreateEntity_1M_ThreeComponents" fullname="EndFrame.Core.Performance.ArchECSBenchmarks.Arch_CreateEntity_1M_ThreeComponents" methodname="Arch_CreateEntity_1M_ThreeComponents" classname="EndFrame.Core.Performance.ArchECSBenchmarks" runstate="Runnable" seed="989506805" result="Passed" start-time="2026-07-16 12:27:53Z" end-time="2026-07-16 12:27:55Z" duration="1.541616" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Arch_CreateEntity_3C in Milliseconds
+Min:		152.75 ms
+Median:		179.43 ms
+Max:		427.50 ms
+Avg:		224.26 ms
+StdDev:		102.20 ms
+SampleCount:	5
+Sum:		1121.31 ms
+First samples:	▂▂▁█▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ArchECSBenchmarks.Arch_CreateEntity_1M_ThreeComponents","ClassName":"EndFrame.Core.Performance.ArchECSBenchmarks","MethodName":"Arch_CreateEntity_1M_ThreeComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Arch_CreateEntity_3C","Unit":2,"IncreaseIsBetter":false,"Samples":[179.4279,183.87710000000005,152.7495,427.49670000000006,177.76060000000008],"Min":152.7495,"Max":427.49670000000006,"Median":179.4279,"Average":224.26236000000004,"StandardDeviation":102.19764949593704,"Sum":1121.3118000000002}]}
+]]></output>
+              </test-case>
+              <test-case id="1008" name="Arch_DestroyEntity_500K" fullname="EndFrame.Core.Performance.ArchECSBenchmarks.Arch_DestroyEntity_500K" methodname="Arch_DestroyEntity_500K" classname="EndFrame.Core.Performance.ArchECSBenchmarks" runstate="Runnable" seed="1541729994" result="Passed" start-time="2026-07-16 12:27:55Z" end-time="2026-07-16 12:27:56Z" duration="0.919851" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Arch_DestroyEntity in Milliseconds
+Min:		98.38 ms
+Median:		101.50 ms
+Max:		122.13 ms
+Avg:		108.70 ms
+StdDev:		10.80 ms
+SampleCount:	5
+Sum:		543.49 ms
+First samples:	▁█▂▁█
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ArchECSBenchmarks.Arch_DestroyEntity_500K","ClassName":"EndFrame.Core.Performance.ArchECSBenchmarks","MethodName":"Arch_DestroyEntity_500K","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Arch_DestroyEntity","Unit":2,"IncreaseIsBetter":false,"Samples":[98.3813,122.13280000000003,101.49660000000006,99.88620000000003,121.59140000000002],"Min":98.3813,"Max":122.13280000000003,"Median":101.49660000000006,"Average":108.69766000000004,"StandardDeviation":10.795146076936616,"Sum":543.4883000000002}]}
+]]></output>
+              </test-case>
+              <test-case id="1004" name="Arch_ForEach_1M_OneComponent" fullname="EndFrame.Core.Performance.ArchECSBenchmarks.Arch_ForEach_1M_OneComponent" methodname="Arch_ForEach_1M_OneComponent" classname="EndFrame.Core.Performance.ArchECSBenchmarks" runstate="Runnable" seed="738562055" result="Passed" start-time="2026-07-16 12:27:56Z" end-time="2026-07-16 12:27:56Z" duration="0.447834" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Arch_ForEach_1C in Milliseconds
+Min:		3.41 ms
+Median:		4.59 ms
+Max:		4.97 ms
+Avg:		4.53 ms
+StdDev:		0.43 ms
+SampleCount:	10
+Sum:		45.29 ms
+First samples:	███▆▆▆▆▅▁▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ArchECSBenchmarks.Arch_ForEach_1M_OneComponent","ClassName":"EndFrame.Core.Performance.ArchECSBenchmarks","MethodName":"Arch_ForEach_1M_OneComponent","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Arch_ForEach_1C","Unit":2,"IncreaseIsBetter":false,"Samples":[4.9388000000000009,4.968499999999999,4.8903,4.598599999999998,4.591000000000001,4.476199999999999,4.430100000000003,4.375599999999999,3.4054,4.615700000000004],"Min":3.4054,"Max":4.968499999999999,"Median":4.594799999999999,"Average":4.529020000000001,"StandardDeviation":0.42501959907750128,"Sum":45.290200000000009}]}
+]]></output>
+              </test-case>
+              <test-case id="1006" name="Arch_ForEach_1M_ThreeComponents" fullname="EndFrame.Core.Performance.ArchECSBenchmarks.Arch_ForEach_1M_ThreeComponents" methodname="Arch_ForEach_1M_ThreeComponents" classname="EndFrame.Core.Performance.ArchECSBenchmarks" runstate="Runnable" seed="2092713670" result="Passed" start-time="2026-07-16 12:27:56Z" end-time="2026-07-16 12:27:57Z" duration="0.542664" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Arch_ForEach_3C in Milliseconds
+Min:		5.76 ms
+Median:		6.12 ms
+Max:		8.69 ms
+Avg:		6.50 ms
+StdDev:		0.91 ms
+SampleCount:	10
+Sum:		64.99 ms
+First samples:	▁▂▁▃▂▂▂▂▆█
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ArchECSBenchmarks.Arch_ForEach_1M_ThreeComponents","ClassName":"EndFrame.Core.Performance.ArchECSBenchmarks","MethodName":"Arch_ForEach_1M_ThreeComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Arch_ForEach_3C","Unit":2,"IncreaseIsBetter":false,"Samples":[5.7774,6.207000000000001,5.763800000000003,6.532499999999999,6.106900000000003,5.9816,6.0229,6.141599999999997,7.767400000000009,8.692700000000002],"Min":5.763800000000003,"Max":8.692700000000002,"Median":6.12425,"Average":6.499380000000002,"StandardDeviation":0.9134889050229361,"Sum":64.99380000000002}]}
+]]></output>
+              </test-case>
+              <test-case id="1005" name="Arch_ForEach_1M_TwoComponents" fullname="EndFrame.Core.Performance.ArchECSBenchmarks.Arch_ForEach_1M_TwoComponents" methodname="Arch_ForEach_1M_TwoComponents" classname="EndFrame.Core.Performance.ArchECSBenchmarks" runstate="Runnable" seed="1527128357" result="Passed" start-time="2026-07-16 12:27:57Z" end-time="2026-07-16 12:27:57Z" duration="0.497386" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Arch_ForEach_2C in Milliseconds
+Min:		5.05 ms
+Median:		5.47 ms
+Max:		6.19 ms
+Avg:		5.52 ms
+StdDev:		0.35 ms
+SampleCount:	10
+Sum:		55.25 ms
+First samples:	▆▃▃▂▄▆▂▁█▅
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ArchECSBenchmarks.Arch_ForEach_1M_TwoComponents","ClassName":"EndFrame.Core.Performance.ArchECSBenchmarks","MethodName":"Arch_ForEach_1M_TwoComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Arch_ForEach_2C","Unit":2,"IncreaseIsBetter":false,"Samples":[5.813799999999997,5.357299999999999,5.355599999999999,5.1828,5.5839,5.837599999999995,5.1547999999999949,5.045200000000001,6.192399999999999,5.725200000000001],"Min":5.045200000000001,"Max":6.192399999999999,"Median":5.470599999999999,"Average":5.5248599999999989,"StandardDeviation":0.34803341563706177,"Sum":55.24859999999998}]}
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1009" name="BurstBenchmarks" fullname="EndFrame.Core.Performance.BurstBenchmarks" classname="EndFrame.Core.Performance.BurstBenchmarks" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-07-16 12:27:57Z" end-time="2026-07-16 12:27:59Z" duration="1.447691" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1010" name="BurstForEach_1M_OneComponent" fullname="EndFrame.Core.Performance.BurstBenchmarks.BurstForEach_1M_OneComponent" methodname="BurstForEach_1M_OneComponent" classname="EndFrame.Core.Performance.BurstBenchmarks" runstate="Runnable" seed="1822938357" result="Passed" start-time="2026-07-16 12:27:57Z" end-time="2026-07-16 12:27:58Z" duration="0.355972" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[BurstForEach_1C in Milliseconds
+Min:		0.30 ms
+Median:		0.36 ms
+Max:		1.14 ms
+Avg:		0.48 ms
+StdDev:		0.27 ms
+SampleCount:	10
+Sum:		4.79 ms
+First samples:	█▆▂▁▁▁▁▁▂▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.BurstBenchmarks.BurstForEach_1M_OneComponent","ClassName":"EndFrame.Core.Performance.BurstBenchmarks","MethodName":"BurstForEach_1M_OneComponent","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"BurstForEach_1C","Unit":2,"IncreaseIsBetter":false,"Samples":[1.1425999999999999,0.8747000000000007,0.43099999999999918,0.3027999999999995,0.3201999999999998,0.3437999999999999,0.30210000000000117,0.2972999999999999,0.38339999999999999,0.39149999999999887],"Min":0.2972999999999999,"Max":1.1425999999999999,"Median":0.3635999999999999,"Average":0.47893999999999989,"StandardDeviation":0.2747534247284282,"Sum":4.789399999999999}]}
+]]></output>
+              </test-case>
+              <test-case id="1013" name="BurstForEach_1M_ThreeComponents" fullname="EndFrame.Core.Performance.BurstBenchmarks.BurstForEach_1M_ThreeComponents" methodname="BurstForEach_1M_ThreeComponents" classname="EndFrame.Core.Performance.BurstBenchmarks" runstate="Runnable" seed="581626920" result="Passed" start-time="2026-07-16 12:27:58Z" end-time="2026-07-16 12:27:58Z" duration="0.398919" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[BurstForEach_3C in Milliseconds
+Min:		1.49 ms
+Median:		1.75 ms
+Max:		2.85 ms
+Avg:		1.90 ms
+StdDev:		0.43 ms
+SampleCount:	10
+Sum:		18.99 ms
+First samples:	▂▁▆█▃▄▄▁▁▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.BurstBenchmarks.BurstForEach_1M_ThreeComponents","ClassName":"EndFrame.Core.Performance.BurstBenchmarks","MethodName":"BurstForEach_1M_ThreeComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"BurstForEach_3C","Unit":2,"IncreaseIsBetter":false,"Samples":[1.6463,1.5329999999999995,2.412000000000001,2.8523999999999996,1.8496000000000006,1.9917000000000016,2.1195999999999985,1.5912000000000007,1.5014000000000004,1.494799999999998],"Min":1.494799999999998,"Max":2.8523999999999996,"Median":1.7479500000000004,"Average":1.8991999999999998,"StandardDeviation":0.42963422815227378,"Sum":18.991999999999999}]}
+]]></output>
+              </test-case>
+              <test-case id="1012" name="BurstForEach_1M_TwoComponents" fullname="EndFrame.Core.Performance.BurstBenchmarks.BurstForEach_1M_TwoComponents" methodname="BurstForEach_1M_TwoComponents" classname="EndFrame.Core.Performance.BurstBenchmarks" runstate="Runnable" seed="1395965985" result="Passed" start-time="2026-07-16 12:27:58Z" end-time="2026-07-16 12:27:58Z" duration="0.348582" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[BurstForEach_2C in Milliseconds
+Min:		0.39 ms
+Median:		0.42 ms
+Max:		0.83 ms
+Avg:		0.50 ms
+StdDev:		0.14 ms
+SampleCount:	10
+Sum:		4.98 ms
+First samples:	█▅▅▃▂▁▁▁▁▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.BurstBenchmarks.BurstForEach_1M_TwoComponents","ClassName":"EndFrame.Core.Performance.BurstBenchmarks","MethodName":"BurstForEach_1M_TwoComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"BurstForEach_2C","Unit":2,"IncreaseIsBetter":false,"Samples":[0.8271999999999995,0.6627999999999998,0.6094999999999997,0.4870000000000001,0.43599999999999997,0.3940999999999999,0.39400000000000015,0.39559999999999997,0.38760000000000086,0.3885000000000005],"Min":0.38760000000000086,"Max":0.8271999999999995,"Median":0.41579999999999997,"Average":0.49823000000000008,"StandardDeviation":0.14429268207362398,"Sum":4.9823}]}
+]]></output>
+              </test-case>
+              <test-case id="1011" name="BurstForEachParallel_1M_OneComponent" fullname="EndFrame.Core.Performance.BurstBenchmarks.BurstForEachParallel_1M_OneComponent" methodname="BurstForEachParallel_1M_OneComponent" classname="EndFrame.Core.Performance.BurstBenchmarks" runstate="Runnable" seed="358937020" result="Passed" start-time="2026-07-16 12:27:58Z" end-time="2026-07-16 12:27:59Z" duration="0.338413" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[BurstForEachParallel_1C in Milliseconds
+Min:		0.05 ms
+Median:		0.08 ms
+Max:		0.25 ms
+Avg:		0.12 ms
+StdDev:		0.08 ms
+SampleCount:	10
+Sum:		1.24 ms
+First samples:	█▇█▃▁▁▁▁▂▄
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.BurstBenchmarks.BurstForEachParallel_1M_OneComponent","ClassName":"EndFrame.Core.Performance.BurstBenchmarks","MethodName":"BurstForEachParallel_1M_OneComponent","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"BurstForEachParallel_1C","Unit":2,"IncreaseIsBetter":false,"Samples":[0.24929999999999986,0.23019999999999997,0.24360000000000027,0.09520000000000018,0.05719999999999992,0.061100000000000157,0.051200000000000137,0.04940000000000033,0.06639999999999979,0.1335999999999995],"Min":0.04940000000000033,"Max":0.24929999999999986,"Median":0.08079999999999998,"Average":0.12372000000000001,"StandardDeviation":0.0805015006071315,"Sum":1.2372}]}
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1014" name="ECSBenchmarks" fullname="EndFrame.Core.Performance.ECSBenchmarks" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-07-16 12:27:59Z" end-time="2026-07-16 12:28:13Z" duration="14.518710" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1021" name="AddComponent_100K" fullname="EndFrame.Core.Performance.ECSBenchmarks.AddComponent_100K" methodname="AddComponent_100K" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="1231479655" result="Passed" start-time="2026-07-16 12:27:59Z" end-time="2026-07-16 12:27:59Z" duration="0.339943" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[AddComponent in Milliseconds
+Min:		18.66 ms
+Median:		18.78 ms
+Max:		19.53 ms
+Avg:		18.98 ms
+StdDev:		0.33 ms
+SampleCount:	5
+Sum:		94.90 ms
+First samples:	█▂▅▁▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.AddComponent_100K","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"AddComponent_100K","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"AddComponent","Unit":2,"IncreaseIsBetter":false,"Samples":[19.5342,18.776900000000006,19.168799999999999,18.6593,18.757400000000005],"Min":18.6593,"Max":19.5342,"Median":18.776900000000006,"Average":18.97932,"StandardDeviation":0.3275453031261454,"Sum":94.8966}]}
+]]></output>
+              </test-case>
+              <test-case id="1029" name="CommandBuffer_AllocatedBytes_100K" fullname="EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_AllocatedBytes_100K" methodname="CommandBuffer_AllocatedBytes_100K" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="1665164866" result="Passed" start-time="2026-07-16 12:27:59Z" end-time="2026-07-16 12:27:59Z" duration="0.371632" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CommandBuffer_Record_100K_Cold_Allocated in Megabytes
+Min:		0.00 mb
+Median:		0.00 mb
+Max:		0.00 mb
+Avg:		0.00 mb
+StdDev:		0.00 mb
+SampleCount:	5
+Sum:		0.00 mb
+First samples:	▁▁▁▁▁
+(not enough samples for histogram)
+
+CommandBuffer_Record_100K_Reused_Allocated in Megabytes
+Min:		0.00 mb
+Median:		0.00 mb
+Max:		0.00 mb
+Avg:		0.00 mb
+StdDev:		0.00 mb
+SampleCount:	5
+Sum:		0.00 mb
+First samples:	▁▁▁▁▁
+(not enough samples for histogram)
+
+CommandBuffer_Playback_100K_Cold_Allocated in Megabytes
+Min:		0.00 mb
+Median:		0.00 mb
+Max:		0.00 mb
+Avg:		0.00 mb
+StdDev:		0.00 mb
+SampleCount:	5
+Sum:		0.00 mb
+First samples:	▁▁▁▁▁
+(not enough samples for histogram)
+
+CommandBuffer_Playback_100K_Reused_Allocated in Megabytes
+Min:		0.00 mb
+Median:		0.00 mb
+Max:		0.00 mb
+Avg:		0.00 mb
+StdDev:		0.00 mb
+SampleCount:	5
+Sum:		0.00 mb
+First samples:	▁▁▁▁▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_AllocatedBytes_100K","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CommandBuffer_AllocatedBytes_100K","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CommandBuffer_Record_100K_Cold_Allocated","Unit":6,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"CommandBuffer_Record_100K_Reused_Allocated","Unit":6,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"CommandBuffer_Playback_100K_Cold_Allocated","Unit":6,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"CommandBuffer_Playback_100K_Reused_Allocated","Unit":6,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0}]}
+]]></output>
+              </test-case>
+              <test-case id="1024" name="CommandBuffer_Playback_100K_Cold" fullname="EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Playback_100K_Cold" methodname="CommandBuffer_Playback_100K_Cold" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="2010853313" result="Passed" start-time="2026-07-16 12:27:59Z" end-time="2026-07-16 12:28:01Z" duration="1.546249" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CommandBuffer_Playback_100K_Cold.GC() in Undefineds
+Min:		148.00 
+Median:		148.00 
+Max:		182.00 
+Avg:		157.00 
+StdDev:		13.21 
+SampleCount:	5
+Sum:		785.00 
+First samples:	▁█▁▃▁
+(not enough samples for histogram)
+
+CommandBuffer_Playback_100K_Cold in Milliseconds
+Min:		4.63 ms
+Median:		4.75 ms
+Max:		5.02 ms
+Avg:		4.82 ms
+StdDev:		0.16 ms
+SampleCount:	5
+Sum:		24.12 ms
+First samples:	█▁█▂▃
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Playback_100K_Cold","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CommandBuffer_Playback_100K_Cold","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CommandBuffer_Playback_100K_Cold.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[148.0,182.0,148.0,159.0,148.0],"Min":148.0,"Max":182.0,"Median":148.0,"Average":157.0,"StandardDeviation":13.206059215375343,"Sum":785.0},{"Name":"CommandBuffer_Playback_100K_Cold","Unit":2,"IncreaseIsBetter":false,"Samples":[5.024699999999996,4.634900000000016,5.0172999999999778,4.698200000000043,4.748699999999872],"Min":4.634900000000016,"Max":5.024699999999996,"Median":4.748699999999872,"Average":4.824759999999981,"StandardDeviation":0.1642540909688354,"Sum":24.123799999999905}]}
+]]></output>
+              </test-case>
+              <test-case id="1026" name="CommandBuffer_Playback_100K_Reused_AlternatingSignatures" fullname="EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Playback_100K_Reused_AlternatingSignatures" methodname="CommandBuffer_Playback_100K_Reused_AlternatingSignatures" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="1682440563" result="Passed" start-time="2026-07-16 12:28:01Z" end-time="2026-07-16 12:28:02Z" duration="1.536856" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CommandBuffer_Playback_100K_Reused_AlternatingSignatures.GC() in Undefineds
+Min:		244.00 
+Median:		244.00 
+Max:		253.00 
+Avg:		247.40 
+StdDev:		4.18 
+SampleCount:	5
+Sum:		1237.00 
+First samples:	▁█▁▇▁
+(not enough samples for histogram)
+
+CommandBuffer_Playback_100K_Reused_AlternatingSignatures in Milliseconds
+Min:		10.72 ms
+Median:		12.18 ms
+Max:		17.09 ms
+Avg:		13.46 ms
+StdDev:		2.60 ms
+SampleCount:	5
+Sum:		67.28 ms
+First samples:	▇▃█▂▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Playback_100K_Reused_AlternatingSignatures","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CommandBuffer_Playback_100K_Reused_AlternatingSignatures","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CommandBuffer_Playback_100K_Reused_AlternatingSignatures.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[244.0,253.0,244.0,252.0,244.0],"Min":244.0,"Max":253.0,"Median":244.0,"Average":247.4,"StandardDeviation":4.176122603564219,"Sum":1237.0},{"Name":"CommandBuffer_Playback_100K_Reused_AlternatingSignatures","Unit":2,"IncreaseIsBetter":false,"Samples":[16.034400000000006,12.178699999999936,17.085500000000026,11.260899999999993,10.716699999999947],"Min":10.716699999999947,"Max":17.085500000000026,"Median":12.178699999999936,"Average":13.45523999999998,"StandardDeviation":2.5990435822433106,"Sum":67.2761999999999}]}
+]]></output>
+              </test-case>
+              <test-case id="1025" name="CommandBuffer_Playback_100K_Reused_Homogeneous" fullname="EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Playback_100K_Reused_Homogeneous" methodname="CommandBuffer_Playback_100K_Reused_Homogeneous" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="1119872084" result="Passed" start-time="2026-07-16 12:28:02Z" end-time="2026-07-16 12:28:04Z" duration="1.544850" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CommandBuffer_Playback_100K_Reused_Homogeneous.GC() in Undefineds
+Min:		147.00 
+Median:		147.00 
+Max:		156.00 
+Avg:		150.60 
+StdDev:		4.41 
+SampleCount:	5
+Sum:		753.00 
+First samples:	▁▁█▁█
+(not enough samples for histogram)
+
+CommandBuffer_Playback_100K_Reused_Homogeneous in Milliseconds
+Min:		4.47 ms
+Median:		4.83 ms
+Max:		7.58 ms
+Avg:		5.56 ms
+StdDev:		1.18 ms
+SampleCount:	5
+Sum:		27.79 ms
+First samples:	▁▂▅▂█
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Playback_100K_Reused_Homogeneous","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CommandBuffer_Playback_100K_Reused_Homogeneous","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CommandBuffer_Playback_100K_Reused_Homogeneous.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[147.0,147.0,156.0,147.0,156.0],"Min":147.0,"Max":156.0,"Median":147.0,"Average":150.6,"StandardDeviation":4.409081537009721,"Sum":753.0},{"Name":"CommandBuffer_Playback_100K_Reused_Homogeneous","Unit":2,"IncreaseIsBetter":false,"Samples":[4.466800000000006,4.711000000000013,6.2029,4.826799999999935,7.580799999999954],"Min":4.466800000000006,"Max":7.580799999999954,"Median":4.826799999999935,"Average":5.557659999999982,"StandardDeviation":1.1790161281339516,"Sum":27.788299999999908}]}
+]]></output>
+              </test-case>
+              <test-case id="1027" name="CommandBuffer_Playback_50K_CreateSet_Reused" fullname="EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Playback_50K_CreateSet_Reused" methodname="CommandBuffer_Playback_50K_CreateSet_Reused" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="1171882860" result="Passed" start-time="2026-07-16 12:28:04Z" end-time="2026-07-16 12:28:05Z" duration="1.535956" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CommandBuffer_Playback_50K_CreateSet_Reused.GC() in Undefineds
+Min:		85.00 
+Median:		93.00 
+Max:		112.00 
+Avg:		95.60 
+StdDev:		8.96 
+SampleCount:	5
+Sum:		478.00 
+First samples:	▃▁▃█▄
+(not enough samples for histogram)
+
+CommandBuffer_Playback_50K_CreateSet_Reused in Milliseconds
+Min:		7.58 ms
+Median:		8.04 ms
+Max:		8.24 ms
+Avg:		7.97 ms
+StdDev:		0.22 ms
+SampleCount:	5
+Sum:		39.86 ms
+First samples:	▅▆█▆▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Playback_50K_CreateSet_Reused","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CommandBuffer_Playback_50K_CreateSet_Reused","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CommandBuffer_Playback_50K_CreateSet_Reused.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[93.0,85.0,92.0,112.0,96.0],"Min":85.0,"Max":112.0,"Median":93.0,"Average":95.6,"StandardDeviation":8.957678270623477,"Sum":478.0},{"Name":"CommandBuffer_Playback_50K_CreateSet_Reused","Unit":2,"IncreaseIsBetter":false,"Samples":[7.9243999999999918,8.03699999999992,8.242999999999939,8.077299999999923,7.581600000000208],"Min":7.581600000000208,"Max":8.242999999999939,"Median":8.03699999999992,"Average":7.972659999999996,"StandardDeviation":0.22064896646020286,"Sum":39.86329999999998}]}
+]]></output>
+              </test-case>
+              <test-case id="1022" name="CommandBuffer_Record_100K_Cold" fullname="EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Record_100K_Cold" methodname="CommandBuffer_Record_100K_Cold" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="850305728" result="Passed" start-time="2026-07-16 12:28:05Z" end-time="2026-07-16 12:28:07Z" duration="1.338278" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CommandBuffer_Record_100K_Cold.GC() in Undefineds
+Min:		31.00 
+Median:		31.00 
+Max:		40.00 
+Avg:		34.60 
+StdDev:		4.41 
+SampleCount:	5
+Sum:		173.00 
+First samples:	▁█▁▁█
+(not enough samples for histogram)
+
+CommandBuffer_Record_100K_Cold in Milliseconds
+Min:		3.92 ms
+Median:		3.94 ms
+Max:		4.02 ms
+Avg:		3.95 ms
+StdDev:		0.04 ms
+SampleCount:	5
+Sum:		19.77 ms
+First samples:	█▄▁▁▃
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Record_100K_Cold","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CommandBuffer_Record_100K_Cold","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CommandBuffer_Record_100K_Cold.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[31.0,40.0,31.0,31.0,40.0],"Min":31.0,"Max":40.0,"Median":31.0,"Average":34.6,"StandardDeviation":4.409081537009721,"Sum":173.0},{"Name":"CommandBuffer_Record_100K_Cold","Unit":2,"IncreaseIsBetter":false,"Samples":[4.020900000000012,3.9669999999999847,3.9220000000000256,3.9157000000000155,3.9402000000000045],"Min":3.9157000000000155,"Max":4.020900000000012,"Median":3.9402000000000045,"Average":3.9531600000000086,"StandardDeviation":0.03826855628318975,"Sum":19.76580000000004}]}
+]]></output>
+              </test-case>
+              <test-case id="1023" name="CommandBuffer_Record_100K_Reused" fullname="EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Record_100K_Reused" methodname="CommandBuffer_Record_100K_Reused" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="205196395" result="Passed" start-time="2026-07-16 12:28:07Z" end-time="2026-07-16 12:28:08Z" duration="1.466696" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CommandBuffer_Record_100K_Reused.GC() in Undefineds
+Min:		6.00 
+Median:		6.00 
+Max:		15.00 
+Avg:		9.60 
+StdDev:		4.41 
+SampleCount:	5
+Sum:		48.00 
+First samples:	█▁▁█▁
+(not enough samples for histogram)
+
+CommandBuffer_Record_100K_Reused in Milliseconds
+Min:		3.01 ms
+Median:		3.05 ms
+Max:		3.08 ms
+Avg:		3.05 ms
+StdDev:		0.03 ms
+SampleCount:	5
+Sum:		15.24 ms
+First samples:	█▄▁▅▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_Record_100K_Reused","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CommandBuffer_Record_100K_Reused","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CommandBuffer_Record_100K_Reused.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[15.0,6.0,6.0,15.0,6.0],"Min":6.0,"Max":15.0,"Median":6.0,"Average":9.6,"StandardDeviation":4.409081537009721,"Sum":48.0},{"Name":"CommandBuffer_Record_100K_Reused","Unit":2,"IncreaseIsBetter":false,"Samples":[3.084799999999973,3.0371999999999845,3.008000000000038,3.0470000000000256,3.0617999999999485],"Min":3.008000000000038,"Max":3.084799999999973,"Median":3.0470000000000256,"Average":3.047759999999994,"StandardDeviation":0.025542247356071847,"Sum":15.23879999999997}]}
+]]></output>
+              </test-case>
+              <test-case id="1028" name="CommandBuffer_RecordAndPlayback_100K_EndToEnd" fullname="EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_RecordAndPlayback_100K_EndToEnd" methodname="CommandBuffer_RecordAndPlayback_100K_EndToEnd" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="1657109627" result="Passed" start-time="2026-07-16 12:28:08Z" end-time="2026-07-16 12:28:10Z" duration="1.441007" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CommandBuffer_RecordAndPlayback_100K_EndToEnd.GC() in Undefineds
+Min:		186.00 
+Median:		186.00 
+Max:		195.00 
+Avg:		187.80 
+StdDev:		3.60 
+SampleCount:	5
+Sum:		939.00 
+First samples:	▁▁█▁▁
+(not enough samples for histogram)
+
+CommandBuffer_RecordAndPlayback_100K_EndToEnd in Milliseconds
+Min:		8.56 ms
+Median:		8.70 ms
+Max:		13.04 ms
+Avg:		9.67 ms
+StdDev:		1.71 ms
+SampleCount:	5
+Sum:		48.37 ms
+First samples:	▁▂█▁▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CommandBuffer_RecordAndPlayback_100K_EndToEnd","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CommandBuffer_RecordAndPlayback_100K_EndToEnd","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CommandBuffer_RecordAndPlayback_100K_EndToEnd.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[186.0,186.0,195.0,186.0,186.0],"Min":186.0,"Max":195.0,"Median":186.0,"Average":187.8,"StandardDeviation":3.6,"Sum":939.0},{"Name":"CommandBuffer_RecordAndPlayback_100K_EndToEnd","Unit":2,"IncreaseIsBetter":false,"Samples":[8.701399999999979,9.379200000000026,13.041600000000017,8.563599999999952,8.688800000000129],"Min":8.563599999999952,"Max":13.041600000000017,"Median":8.701399999999979,"Average":9.67492000000002,"StandardDeviation":1.707465403924776,"Sum":48.3746000000001}]}
+]]></output>
+              </test-case>
+              <test-case id="1017" name="CreateEntities_ReusedIds_EntityInfoMemory" fullname="EndFrame.Core.Performance.ECSBenchmarks.CreateEntities_ReusedIds_EntityInfoMemory" methodname="CreateEntities_ReusedIds_EntityInfoMemory" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="920645307" result="Passed" start-time="2026-07-16 12:28:10Z" end-time="2026-07-16 12:28:10Z" duration="0.241155" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CreateEntities_ReusedIds_EntityInfoMemory 3.00 Megabytes
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CreateEntities_ReusedIds_EntityInfoMemory","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CreateEntities_ReusedIds_EntityInfoMemory","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CreateEntities_ReusedIds_EntityInfoMemory","Unit":6,"IncreaseIsBetter":false,"Samples":[3.0],"Min":3.0,"Max":3.0,"Median":3.0,"Average":3.0,"StandardDeviation":0.0,"Sum":3.0}]}
+]]></output>
+              </test-case>
+              <test-case id="1015" name="CreateEntity_1M_OneComponent" fullname="EndFrame.Core.Performance.ECSBenchmarks.CreateEntity_1M_OneComponent" methodname="CreateEntity_1M_OneComponent" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="2083363850" result="Passed" start-time="2026-07-16 12:28:10Z" end-time="2026-07-16 12:28:11Z" duration="0.710599" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CreateEntity_1C in Milliseconds
+Min:		75.17 ms
+Median:		76.55 ms
+Max:		97.36 ms
+Avg:		82.30 ms
+StdDev:		8.61 ms
+SampleCount:	5
+Sum:		411.50 ms
+First samples:	▁▁▅█▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CreateEntity_1M_OneComponent","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CreateEntity_1M_OneComponent","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CreateEntity_1C","Unit":2,"IncreaseIsBetter":false,"Samples":[75.83320000000002,76.5548,86.584,97.36410000000001,75.1676],"Min":75.1676,"Max":97.36410000000001,"Median":76.5548,"Average":82.30074,"StandardDeviation":8.613683499084467,"Sum":411.50370000000006}]}
+]]></output>
+              </test-case>
+              <test-case id="1016" name="CreateEntity_1M_ThreeComponents" fullname="EndFrame.Core.Performance.ECSBenchmarks.CreateEntity_1M_ThreeComponents" methodname="CreateEntity_1M_ThreeComponents" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="1632352994" result="Passed" start-time="2026-07-16 12:28:11Z" end-time="2026-07-16 12:28:11Z" duration="0.759745" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[CreateEntity_3C in Milliseconds
+Min:		84.36 ms
+Median:		85.77 ms
+Max:		104.20 ms
+Avg:		89.97 ms
+StdDev:		7.43 ms
+SampleCount:	5
+Sum:		449.87 ms
+First samples:	▁▁▃█▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.CreateEntity_1M_ThreeComponents","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"CreateEntity_1M_ThreeComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"CreateEntity_3C","Unit":2,"IncreaseIsBetter":false,"Samples":[85.06,84.36339999999999,90.48139999999998,104.19819999999999,85.76609999999994],"Min":84.36339999999999,"Max":104.19819999999999,"Median":85.76609999999994,"Average":89.97381999999998,"StandardDeviation":7.428566093237649,"Sum":449.8690999999999}]}
+]]></output>
+              </test-case>
+              <test-case id="1030" name="DestroyEntity_500K" fullname="EndFrame.Core.Performance.ECSBenchmarks.DestroyEntity_500K" methodname="DestroyEntity_500K" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="286349362" result="Passed" start-time="2026-07-16 12:28:11Z" end-time="2026-07-16 12:28:12Z" duration="0.542950" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[DestroyEntity in Milliseconds
+Min:		53.16 ms
+Median:		53.26 ms
+Max:		53.42 ms
+Avg:		53.28 ms
+StdDev:		0.09 ms
+SampleCount:	5
+Sum:		266.42 ms
+First samples:	▃▄▆▁█
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.DestroyEntity_500K","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"DestroyEntity_500K","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"DestroyEntity","Unit":2,"IncreaseIsBetter":false,"Samples":[53.228100000000008,53.264600000000019,53.34480000000002,53.16,53.42180000000002],"Min":53.16,"Max":53.42180000000002,"Median":53.264600000000019,"Average":53.283860000000007,"StandardDeviation":0.09117296967852634,"Sum":266.4193}]}
+]]></output>
+              </test-case>
+              <test-case id="1018" name="ForEach_1M_OneComponent" fullname="EndFrame.Core.Performance.ECSBenchmarks.ForEach_1M_OneComponent" methodname="ForEach_1M_OneComponent" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="1439477757" result="Passed" start-time="2026-07-16 12:28:12Z" end-time="2026-07-16 12:28:12Z" duration="0.351091" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[ForEach_1C in Milliseconds
+Min:		2.58 ms
+Median:		2.61 ms
+Max:		2.72 ms
+Avg:		2.63 ms
+StdDev:		0.04 ms
+SampleCount:	10
+Sum:		26.28 ms
+First samples:	█▆▂▅▃▂▂▂▂▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.ForEach_1M_OneComponent","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"ForEach_1M_OneComponent","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"ForEach_1C","Unit":2,"IncreaseIsBetter":false,"Samples":[2.7245,2.6782000000000005,2.6084000000000016,2.662799999999999,2.612400000000001,2.6069999999999995,2.5988000000000008,2.6003000000000009,2.6104999999999984,2.5795999999999994],"Min":2.5795999999999994,"Max":2.7245,"Median":2.60945,"Average":2.62825,"StandardDeviation":0.04287186140115676,"Sum":26.2825}]}
+]]></output>
+              </test-case>
+              <test-case id="1020" name="ForEach_1M_ThreeComponents" fullname="EndFrame.Core.Performance.ECSBenchmarks.ForEach_1M_ThreeComponents" methodname="ForEach_1M_ThreeComponents" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="62300130" result="Passed" start-time="2026-07-16 12:28:12Z" end-time="2026-07-16 12:28:13Z" duration="0.407963" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[ForEach_3C in Milliseconds
+Min:		3.75 ms
+Median:		3.85 ms
+Max:		4.56 ms
+Avg:		3.97 ms
+StdDev:		0.26 ms
+SampleCount:	10
+Sum:		39.73 ms
+First samples:	█▅▂▂▅▁▂▂▁▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.ForEach_1M_ThreeComponents","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"ForEach_1M_ThreeComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"ForEach_3C","Unit":2,"IncreaseIsBetter":false,"Samples":[4.564799999999998,4.1784,3.8736000000000034,3.8549000000000008,4.2593,3.752900000000004,3.8247,3.8504999999999969,3.796199999999999,3.771500000000003],"Min":3.752900000000004,"Max":4.564799999999998,"Median":3.8526999999999989,"Average":3.9726800000000006,"StandardDeviation":0.25603020837393289,"Sum":39.726800000000007}]}
+]]></output>
+              </test-case>
+              <test-case id="1019" name="ForEach_1M_TwoComponents" fullname="EndFrame.Core.Performance.ECSBenchmarks.ForEach_1M_TwoComponents" methodname="ForEach_1M_TwoComponents" classname="EndFrame.Core.Performance.ECSBenchmarks" runstate="Runnable" seed="1131359023" result="Passed" start-time="2026-07-16 12:28:13Z" end-time="2026-07-16 12:28:13Z" duration="0.375255" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[ForEach_2C in Milliseconds
+Min:		3.10 ms
+Median:		3.26 ms
+Max:		3.50 ms
+Avg:		3.26 ms
+StdDev:		0.12 ms
+SampleCount:	10
+Sum:		32.60 ms
+First samples:	▆▆█▃▂▂▁▄▄▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.ECSBenchmarks.ForEach_1M_TwoComponents","ClassName":"EndFrame.Core.Performance.ECSBenchmarks","MethodName":"ForEach_1M_TwoComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"ForEach_2C","Unit":2,"IncreaseIsBetter":false,"Samples":[3.376999999999999,3.366900000000001,3.5004000000000028,3.2413999999999989,3.172400000000003,3.1402,3.099899999999998,3.2923000000000046,3.2720000000000057,3.137599999999999],"Min":3.099899999999998,"Max":3.5004000000000028,"Median":3.256700000000002,"Average":3.260010000000001,"StandardDeviation":0.12127719859891303,"Sum":32.60010000000001}]}
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1031" name="LeoECSLiteBenchmarks" fullname="EndFrame.Core.Performance.LeoECSLiteBenchmarks" classname="EndFrame.Core.Performance.LeoECSLiteBenchmarks" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-07-16 12:28:13Z" end-time="2026-07-16 12:28:18Z" duration="4.548435" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1037" name="Leo_AddComponent_100K" fullname="EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_AddComponent_100K" methodname="Leo_AddComponent_100K" classname="EndFrame.Core.Performance.LeoECSLiteBenchmarks" runstate="Runnable" seed="1700080323" result="Passed" start-time="2026-07-16 12:28:13Z" end-time="2026-07-16 12:28:13Z" duration="0.315420" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Leo_AddComponent in Milliseconds
+Min:		9.31 ms
+Median:		9.77 ms
+Max:		10.72 ms
+Avg:		9.87 ms
+StdDev:		0.52 ms
+SampleCount:	5
+Sum:		49.33 ms
+First samples:	▁▁▃█▅
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_AddComponent_100K","ClassName":"EndFrame.Core.Performance.LeoECSLiteBenchmarks","MethodName":"Leo_AddComponent_100K","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Leo_AddComponent","Unit":2,"IncreaseIsBetter":false,"Samples":[9.372600000000002,9.311399999999999,9.7712,10.7153,10.163800000000002],"Min":9.311399999999999,"Max":10.7153,"Median":9.7712,"Average":9.86686,"StandardDeviation":0.5234507411399851,"Sum":49.334300000000009}]}
+]]></output>
+              </test-case>
+              <test-case id="1032" name="Leo_CreateEntity_1M_OneComponent" fullname="EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_CreateEntity_1M_OneComponent" methodname="Leo_CreateEntity_1M_OneComponent" classname="EndFrame.Core.Performance.LeoECSLiteBenchmarks" runstate="Runnable" seed="1532103264" result="Passed" start-time="2026-07-16 12:28:13Z" end-time="2026-07-16 12:28:14Z" duration="0.632637" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Leo_CreateEntity_1C in Milliseconds
+Min:		57.08 ms
+Median:		65.25 ms
+Max:		76.17 ms
+Avg:		65.74 ms
+StdDev:		7.40 ms
+SampleCount:	5
+Sum:		328.72 ms
+First samples:	▂▆▄█▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_CreateEntity_1M_OneComponent","ClassName":"EndFrame.Core.Performance.LeoECSLiteBenchmarks","MethodName":"Leo_CreateEntity_1M_OneComponent","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Leo_CreateEntity_1C","Unit":2,"IncreaseIsBetter":false,"Samples":[58.44720000000001,71.7813,65.24540000000002,76.172,57.07679999999999],"Min":57.07679999999999,"Max":76.172,"Median":65.24540000000002,"Average":65.74454,"StandardDeviation":7.400059754785767,"Sum":328.7227}]}
+]]></output>
+              </test-case>
+              <test-case id="1033" name="Leo_CreateEntity_1M_ThreeComponents" fullname="EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_CreateEntity_1M_ThreeComponents" methodname="Leo_CreateEntity_1M_ThreeComponents" classname="EndFrame.Core.Performance.LeoECSLiteBenchmarks" runstate="Runnable" seed="808375564" result="Passed" start-time="2026-07-16 12:28:14Z" end-time="2026-07-16 12:28:15Z" duration="1.392415" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Leo_CreateEntity_3C in Milliseconds
+Min:		147.32 ms
+Median:		151.40 ms
+Max:		359.05 ms
+Avg:		200.42 ms
+StdDev:		81.13 ms
+SampleCount:	5
+Sum:		1002.11 ms
+First samples:	▁▁█▃▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_CreateEntity_1M_ThreeComponents","ClassName":"EndFrame.Core.Performance.LeoECSLiteBenchmarks","MethodName":"Leo_CreateEntity_1M_ThreeComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Leo_CreateEntity_3C","Unit":2,"IncreaseIsBetter":false,"Samples":[150.6753,151.40209999999997,359.0534,193.66820000000008,147.3152],"Min":147.3152,"Max":359.0534,"Median":151.40209999999997,"Average":200.42284,"StandardDeviation":81.1265084174242,"Sum":1002.1142}]}
+]]></output>
+              </test-case>
+              <test-case id="1038" name="Leo_DestroyEntity_500K" fullname="EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_DestroyEntity_500K" methodname="Leo_DestroyEntity_500K" classname="EndFrame.Core.Performance.LeoECSLiteBenchmarks" runstate="Runnable" seed="1297297071" result="Passed" start-time="2026-07-16 12:28:15Z" end-time="2026-07-16 12:28:16Z" duration="0.403416" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Leo_DestroyEntity in Milliseconds
+Min:		26.56 ms
+Median:		27.13 ms
+Max:		42.45 ms
+Avg:		30.19 ms
+StdDev:		6.15 ms
+SampleCount:	5
+Sum:		150.96 ms
+First samples:	▁▂▁█▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_DestroyEntity_500K","ClassName":"EndFrame.Core.Performance.LeoECSLiteBenchmarks","MethodName":"Leo_DestroyEntity_500K","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Leo_DestroyEntity","Unit":2,"IncreaseIsBetter":false,"Samples":[27.125900000000006,27.964200000000007,26.5604,42.454899999999998,26.852800000000003],"Min":26.5604,"Max":42.454899999999998,"Median":27.125900000000006,"Average":30.19164,"StandardDeviation":6.149496776354953,"Sum":150.9582}]}
+]]></output>
+              </test-case>
+              <test-case id="1034" name="Leo_ForEach_1M_OneComponent" fullname="EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_ForEach_1M_OneComponent" methodname="Leo_ForEach_1M_OneComponent" classname="EndFrame.Core.Performance.LeoECSLiteBenchmarks" runstate="Runnable" seed="1391335167" result="Passed" start-time="2026-07-16 12:28:16Z" end-time="2026-07-16 12:28:16Z" duration="0.417492" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Leo_ForEach_1C in Milliseconds
+Min:		5.55 ms
+Median:		5.80 ms
+Max:		6.18 ms
+Avg:		5.82 ms
+StdDev:		0.21 ms
+SampleCount:	10
+Sum:		58.25 ms
+First samples:	█▄▇▄▂▇▄▂▂▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_ForEach_1M_OneComponent","ClassName":"EndFrame.Core.Performance.LeoECSLiteBenchmarks","MethodName":"Leo_ForEach_1M_OneComponent","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Leo_ForEach_1C","Unit":2,"IncreaseIsBetter":false,"Samples":[6.1751000000000009,5.792100000000001,6.076799999999999,5.809699999999999,5.598800000000004,6.1036,5.857499999999995,5.6314999999999959,5.6511,5.551299999999998],"Min":5.551299999999998,"Max":6.1751000000000009,"Median":5.8009,"Average":5.824749999999999,"StandardDeviation":0.21441196911553249,"Sum":58.24749999999999}]}
+]]></output>
+              </test-case>
+              <test-case id="1036" name="Leo_ForEach_1M_ThreeComponents" fullname="EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_ForEach_1M_ThreeComponents" methodname="Leo_ForEach_1M_ThreeComponents" classname="EndFrame.Core.Performance.LeoECSLiteBenchmarks" runstate="Runnable" seed="229390911" result="Passed" start-time="2026-07-16 12:28:16Z" end-time="2026-07-16 12:28:17Z" duration="0.786602" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Leo_ForEach_3C in Milliseconds
+Min:		17.35 ms
+Median:		17.56 ms
+Max:		20.59 ms
+Avg:		17.84 ms
+StdDev:		0.93 ms
+SampleCount:	10
+Sum:		178.41 ms
+First samples:	▁▁█▂▁▁▁▁▂▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_ForEach_1M_ThreeComponents","ClassName":"EndFrame.Core.Performance.LeoECSLiteBenchmarks","MethodName":"Leo_ForEach_1M_ThreeComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Leo_ForEach_3C","Unit":2,"IncreaseIsBetter":false,"Samples":[17.5366,17.473100000000004,20.585899999999996,17.687600000000005,17.576800000000007,17.363799999999999,17.39590000000001,17.348799999999984,17.84699999999998,17.590599999999996],"Min":17.348799999999984,"Max":20.585899999999996,"Median":17.556700000000004,"Average":17.840609999999999,"StandardDeviation":0.9266416949932687,"Sum":178.40609999999999}]}
+]]></output>
+              </test-case>
+              <test-case id="1035" name="Leo_ForEach_1M_TwoComponents" fullname="EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_ForEach_1M_TwoComponents" methodname="Leo_ForEach_1M_TwoComponents" classname="EndFrame.Core.Performance.LeoECSLiteBenchmarks" runstate="Runnable" seed="336771754" result="Passed" start-time="2026-07-16 12:28:17Z" end-time="2026-07-16 12:28:18Z" duration="0.590596" asserts="0">
+                <properties>
+                  <property name="Category" value="Performance" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Leo_ForEach_2C in Milliseconds
+Min:		9.78 ms
+Median:		10.96 ms
+Max:		16.32 ms
+Avg:		11.32 ms
+StdDev:		1.86 ms
+SampleCount:	10
+Sum:		113.15 ms
+First samples:	▂▁▁▁▃▃▃▁▄█
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"EndFrame.Core.Performance.LeoECSLiteBenchmarks.Leo_ForEach_1M_TwoComponents","ClassName":"EndFrame.Core.Performance.LeoECSLiteBenchmarks","MethodName":"Leo_ForEach_1M_TwoComponents","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Leo_ForEach_2C","Unit":2,"IncreaseIsBetter":false,"Samples":[10.547799999999999,9.825199999999996,9.9647,9.7802,11.3626,11.614100000000008,11.393999999999992,10.039600000000008,12.308400000000006,16.317899999999996],"Min":9.7802,"Max":16.317899999999996,"Median":10.9552,"Average":11.31545,"StandardDeviation":1.8635311557631645,"Sum":113.1545}]}
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1202" name="EndFrame.Core.Tests.dll" fullname="D:/Project/Unity/EndFrame/Library/ScriptAssemblies/EndFrame.Core.Tests.dll" runstate="Runnable" testcasecount="147" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.148380" total="147" passed="147" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="26900" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1203" name="EndFrame" fullname="EndFrame" runstate="Runnable" testcasecount="147" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.144353" total="147" passed="147" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1204" name="Core" fullname="EndFrame.Core" runstate="Runnable" testcasecount="147" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.142248" total="147" passed="147" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1205" name="Tests" fullname="EndFrame.Core.Tests" runstate="Runnable" testcasecount="147" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.140814" total="147" passed="147" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1043" name="ArchetypeTests" fullname="EndFrame.Core.Tests.ArchetypeTests" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.009921" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1052" name="ArchetypeGraph_AddRemoveEdge" fullname="EndFrame.Core.Tests.ArchetypeTests.ArchetypeGraph_AddRemoveEdge" methodname="ArchetypeGraph_AddRemoveEdge" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="74179524" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.002330" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1050" name="ComponentOffsets_CorrectLayout" fullname="EndFrame.Core.Tests.ArchetypeTests.ComponentOffsets_CorrectLayout" methodname="ComponentOffsets_CorrectLayout" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="598335498" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000195" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="EmptyChunk_IsReturnedImmediately" fullname="EndFrame.Core.Tests.ArchetypeTests.EmptyChunk_IsReturnedImmediately" methodname="EmptyChunk_IsReturnedImmediately" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="699694045" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000208" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1055" name="EmptyChunk_SwapRemovePreservesActiveChunk" fullname="EndFrame.Core.Tests.ArchetypeTests.EmptyChunk_SwapRemovePreservesActiveChunk" methodname="EmptyChunk_SwapRemovePreservesActiveChunk" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="1150991613" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000249" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1044" name="EntityCapacity_CalculatedCorrectly" fullname="EndFrame.Core.Tests.ArchetypeTests.EntityCapacity_CalculatedCorrectly" methodname="EntityCapacity_CalculatedCorrectly" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="1793995839" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000133" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1045" name="EntityCapacity_MultipleComponents" fullname="EndFrame.Core.Tests.ArchetypeTests.EntityCapacity_MultipleComponents" methodname="EntityCapacity_MultipleComponents" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="1342892838" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000137" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1056" name="EntityCount_SumsAcrossChunks" fullname="EndFrame.Core.Tests.ArchetypeTests.EntityCount_SumsAcrossChunks" methodname="EntityCount_SumsAcrossChunks" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="194007394" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000233" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1051" name="GetComponentIndex_Found" fullname="EndFrame.Core.Tests.ArchetypeTests.GetComponentIndex_Found" methodname="GetComponentIndex_Found" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="617635961" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000187" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1048" name="GetOrCreateChunk_AllocatesNewWhenFull" fullname="EndFrame.Core.Tests.ArchetypeTests.GetOrCreateChunk_AllocatesNewWhenFull" methodname="GetOrCreateChunk_AllocatesNewWhenFull" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="1332756536" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.001389" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1046" name="GetOrCreateChunk_CreatesFirst" fullname="EndFrame.Core.Tests.ArchetypeTests.GetOrCreateChunk_CreatesFirst" methodname="GetOrCreateChunk_CreatesFirst" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="111692087" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000331" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1047" name="GetOrCreateChunk_ReusesNonFull" fullname="EndFrame.Core.Tests.ArchetypeTests.GetOrCreateChunk_ReusesNonFull" methodname="GetOrCreateChunk_ReusesNonFull" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="608297941" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000128" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1049" name="GetOrCreateChunk_ReusesNonLastNonFullChunk" fullname="EndFrame.Core.Tests.ArchetypeTests.GetOrCreateChunk_ReusesNonLastNonFullChunk" methodname="GetOrCreateChunk_ReusesNonLastNonFullChunk" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="195345852" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000176" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1054" name="TrimEmptyChunks_RemovesNeverUsedChunk" fullname="EndFrame.Core.Tests.ArchetypeTests.TrimEmptyChunks_RemovesNeverUsedChunk" methodname="TrimEmptyChunks_RemovesNeverUsedChunk" classname="EndFrame.Core.Tests.ArchetypeTests" runstate="Runnable" seed="1700712445" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000212" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1057" name="BitSetTests" fullname="EndFrame.Core.Tests.BitSetTests" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.009623" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1059" name="Clear_RemovesBit" fullname="EndFrame.Core.Tests.BitSetTests.Clear_RemovesBit" methodname="Clear_RemovesBit" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" seed="226179791" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000407" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1062" name="ContainsAll_EmptySet" fullname="EndFrame.Core.Tests.BitSetTests.ContainsAll_EmptySet" methodname="ContainsAll_EmptySet" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" seed="536214210" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000169" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1061" name="ContainsAll_SubsetCheck" fullname="EndFrame.Core.Tests.BitSetTests.ContainsAll_SubsetCheck" methodname="ContainsAll_SubsetCheck" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" seed="166799329" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000266" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1063" name="ContainsAny_OverlapCheck" fullname="EndFrame.Core.Tests.BitSetTests.ContainsAny_OverlapCheck" methodname="ContainsAny_OverlapCheck" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" seed="679294168" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000241" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1066" name="Equality_DifferentBits" fullname="EndFrame.Core.Tests.BitSetTests.Equality_DifferentBits" methodname="Equality_DifferentBits" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" seed="1502612169" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000181" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1065" name="Equality_SameBits" fullname="EndFrame.Core.Tests.BitSetTests.Equality_SameBits" methodname="Equality_SameBits" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" seed="1299593150" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000221" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1064" name="IsEmpty_DefaultIsEmpty" fullname="EndFrame.Core.Tests.BitSetTests.IsEmpty_DefaultIsEmpty" methodname="IsEmpty_DefaultIsEmpty" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" seed="78057236" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000177" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1067" name="OutOfRange_Throws" fullname="EndFrame.Core.Tests.BitSetTests.OutOfRange_Throws" methodname="OutOfRange_Throws" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" seed="979493032" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.002733" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1058" name="Set_And_Has" fullname="EndFrame.Core.Tests.BitSetTests.Set_And_Has" methodname="Set_And_Has" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" seed="1189524716" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000207" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1060" name="Set_MultipleBitsAcrossSlots" fullname="EndFrame.Core.Tests.BitSetTests.Set_MultipleBitsAcrossSlots" methodname="Set_MultipleBitsAcrossSlots" classname="EndFrame.Core.Tests.BitSetTests" runstate="Runnable" seed="2135491100" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000631" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1068" name="BurstForEachTests" fullname="EndFrame.Core.Tests.BurstForEachTests" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.030409" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1074" name="BurstForEach_CapturedVariable_Fallback" fullname="EndFrame.Core.Tests.BurstForEachTests.BurstForEach_CapturedVariable_Fallback" methodname="BurstForEach_CapturedVariable_Fallback" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="258549177" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.001855" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1075" name="BurstForEach_Empty_NoIteration" fullname="EndFrame.Core.Tests.BurstForEachTests.BurstForEach_Empty_NoIteration" methodname="BurstForEach_Empty_NoIteration" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="259947377" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000370" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1072" name="BurstForEach_FourComponents_Fallback" fullname="EndFrame.Core.Tests.BurstForEachTests.BurstForEach_FourComponents_Fallback" methodname="BurstForEach_FourComponents_Fallback" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="1434991962" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.001996" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1077" name="BurstForEach_MultipleArchetypes" fullname="EndFrame.Core.Tests.BurstForEachTests.BurstForEach_MultipleArchetypes" methodname="BurstForEach_MultipleArchetypes" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="872293398" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000868" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1069" name="BurstForEach_SingleComponent_Fallback" fullname="EndFrame.Core.Tests.BurstForEachTests.BurstForEach_SingleComponent_Fallback" methodname="BurstForEach_SingleComponent_Fallback" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="2041496251" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000340" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1071" name="BurstForEach_ThreeComponents_Fallback" fullname="EndFrame.Core.Tests.BurstForEachTests.BurstForEach_ThreeComponents_Fallback" methodname="BurstForEach_ThreeComponents_Fallback" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="874528241" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000541" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1070" name="BurstForEach_TwoComponents_Fallback" fullname="EndFrame.Core.Tests.BurstForEachTests.BurstForEach_TwoComponents_Fallback" methodname="BurstForEach_TwoComponents_Fallback" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="1613946661" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000368" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1073" name="BurstForEach_WithEntity_Fallback" fullname="EndFrame.Core.Tests.BurstForEachTests.BurstForEach_WithEntity_Fallback" methodname="BurstForEach_WithEntity_Fallback" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="1797777761" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.001403" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1076" name="BurstForEachParallel_ManagedFallback" fullname="EndFrame.Core.Tests.BurstForEachTests.BurstForEachParallel_ManagedFallback" methodname="BurstForEachParallel_ManagedFallback" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="523746824" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000291" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1084" name="CachedBurstChunkRanges_ReusedAndInvalidatedByStructuralChanges" fullname="EndFrame.Core.Tests.BurstForEachTests.CachedBurstChunkRanges_ReusedAndInvalidatedByStructuralChanges" methodname="CachedBurstChunkRanges_ReusedAndInvalidatedByStructuralChanges" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="631359982" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000864" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1086" name="ExecuteUpdate_BurstForEachParallel_UpdatesMultipleChunks" fullname="EndFrame.Core.Tests.BurstForEachTests.ExecuteUpdate_BurstForEachParallel_UpdatesMultipleChunks" methodname="ExecuteUpdate_BurstForEachParallel_UpdatesMultipleChunks" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="989520865" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.011440" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1085" name="ExecuteUpdate_FallsBackToOnUpdate" fullname="EndFrame.Core.Tests.BurstForEachTests.ExecuteUpdate_FallsBackToOnUpdate" methodname="ExecuteUpdate_FallsBackToOnUpdate" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="2052993262" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000723" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1081" name="ForEachChunkRaw_ManyEntities_SpansMultipleChunks" fullname="EndFrame.Core.Tests.BurstForEachTests.ForEachChunkRaw_ManyEntities_SpansMultipleChunks" methodname="ForEachChunkRaw_ManyEntities_SpansMultipleChunks" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="1506845664" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.001355" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1078" name="ForEachChunkRaw_SingleComponent" fullname="EndFrame.Core.Tests.BurstForEachTests.ForEachChunkRaw_SingleComponent" methodname="ForEachChunkRaw_SingleComponent" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="40392587" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000279" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1080" name="ForEachChunkRaw_ThreeComponents" fullname="EndFrame.Core.Tests.BurstForEachTests.ForEachChunkRaw_ThreeComponents" methodname="ForEachChunkRaw_ThreeComponents" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="852192607" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000420" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1079" name="ForEachChunkRaw_TwoComponents" fullname="EndFrame.Core.Tests.BurstForEachTests.ForEachChunkRaw_TwoComponents" methodname="ForEachChunkRaw_TwoComponents" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="480566071" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000420" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1082" name="ForEachChunkRaw_WithEntity" fullname="EndFrame.Core.Tests.BurstForEachTests.ForEachChunkRaw_WithEntity" methodname="ForEachChunkRaw_WithEntity" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="2080547629" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000384" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1083" name="NativeBurstChunkRanges_ExposeAllChunks" fullname="EndFrame.Core.Tests.BurstForEachTests.NativeBurstChunkRanges_ExposeAllChunks" methodname="NativeBurstChunkRanges_ExposeAllChunks" classname="EndFrame.Core.Tests.BurstForEachTests" runstate="Runnable" seed="493894058" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.001116" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1087" name="ChunkTests" fullname="EndFrame.Core.Tests.ChunkTests" classname="EndFrame.Core.Tests.ChunkTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.006316" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1088" name="AddEntity_IncreasesCount" fullname="EndFrame.Core.Tests.ChunkTests.AddEntity_IncreasesCount" methodname="AddEntity_IncreasesCount" classname="EndFrame.Core.Tests.ChunkTests" runstate="Runnable" seed="1634844280" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000526" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1089" name="AddEntity_StoresEntityCorrectly" fullname="EndFrame.Core.Tests.ChunkTests.AddEntity_StoresEntityCorrectly" methodname="AddEntity_StoresEntityCorrectly" classname="EndFrame.Core.Tests.ChunkTests" runstate="Runnable" seed="1903338842" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000200" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1095" name="EntityCapacity_ReasonableForPosition" fullname="EndFrame.Core.Tests.ChunkTests.EntityCapacity_ReasonableForPosition" methodname="EntityCapacity_ReasonableForPosition" classname="EndFrame.Core.Tests.ChunkTests" runstate="Runnable" seed="566463417" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000152" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1094" name="IsFull_RespectCapacity" fullname="EndFrame.Core.Tests.ChunkTests.IsFull_RespectCapacity" methodname="IsFull_RespectCapacity" classname="EndFrame.Core.Tests.ChunkTests" runstate="Runnable" seed="1770781759" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000199" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1093" name="RemoveEntity_LastElement" fullname="EndFrame.Core.Tests.ChunkTests.RemoveEntity_LastElement" methodname="RemoveEntity_LastElement" classname="EndFrame.Core.Tests.ChunkTests" runstate="Runnable" seed="384402091" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000196" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1092" name="RemoveEntity_SwapBack" fullname="EndFrame.Core.Tests.ChunkTests.RemoveEntity_SwapBack" methodname="RemoveEntity_SwapBack" classname="EndFrame.Core.Tests.ChunkTests" runstate="Runnable" seed="402467022" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000281" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1091" name="SoA_MultipleComponents" fullname="EndFrame.Core.Tests.ChunkTests.SoA_MultipleComponents" methodname="SoA_MultipleComponents" classname="EndFrame.Core.Tests.ChunkTests" runstate="Runnable" seed="1168423874" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000223" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1090" name="SoA_ReadWriteComponent" fullname="EndFrame.Core.Tests.ChunkTests.SoA_ReadWriteComponent" methodname="SoA_ReadWriteComponent" classname="EndFrame.Core.Tests.ChunkTests" runstate="Runnable" seed="550003401" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000191" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1096" name="CommandBufferTests" fullname="EndFrame.Core.Tests.CommandBufferTests" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.014061" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1101" name="AddComponent_Playback" fullname="EndFrame.Core.Tests.CommandBufferTests.AddComponent_Playback" methodname="AddComponent_Playback" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="36685699" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.001151" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1111" name="Clear_ResetsBuffer" fullname="EndFrame.Core.Tests.CommandBufferTests.Clear_ResetsBuffer" methodname="Clear_ResetsBuffer" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="588115515" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000213" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1110" name="Clear_StaleDeferredHandle_DoesNotResolveInNextGeneration" fullname="EndFrame.Core.Tests.CommandBufferTests.Clear_StaleDeferredHandle_DoesNotResolveInNextGeneration" methodname="Clear_StaleDeferredHandle_DoesNotResolveInNextGeneration" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="1637196236" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000454" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1099" name="CreateEntity_DynamicArray_IsOwnedByBuffer" fullname="EndFrame.Core.Tests.CommandBufferTests.CreateEntity_DynamicArray_IsOwnedByBuffer" methodname="CreateEntity_DynamicArray_IsOwnedByBuffer" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="851472698" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000593" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1108" name="CreateEntity_FirstDeferredHandle_DoesNotEqualNull" fullname="EndFrame.Core.Tests.CommandBufferTests.CreateEntity_FirstDeferredHandle_DoesNotEqualNull" methodname="CreateEntity_FirstDeferredHandle_DoesNotEqualNull" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="854281435" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000280" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1097" name="CreateEntity_Playback" fullname="EndFrame.Core.Tests.CommandBufferTests.CreateEntity_Playback" methodname="CreateEntity_Playback" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="1470100852" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000201" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1098" name="CreateEntity_ZeroToFourComponents_Playback" fullname="EndFrame.Core.Tests.CommandBufferTests.CreateEntity_ZeroToFourComponents_Playback" methodname="CreateEntity_ZeroToFourComponents_Playback" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="1092612632" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000569" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1112" name="DestroyEntity_AlreadyDead_NoThrow" fullname="EndFrame.Core.Tests.CommandBufferTests.DestroyEntity_AlreadyDead_NoThrow" methodname="DestroyEntity_AlreadyDead_NoThrow" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="1747672934" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000790" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1100" name="DestroyEntity_Playback" fullname="EndFrame.Core.Tests.CommandBufferTests.DestroyEntity_Playback" methodname="DestroyEntity_Playback" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="1854135514" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000214" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1109" name="EntityNull_DoesNotResolveToFirstDeferredEntity" fullname="EndFrame.Core.Tests.CommandBufferTests.EntityNull_DoesNotResolveToFirstDeferredEntity" methodname="EntityNull_DoesNotResolveToFirstDeferredEntity" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="226805527" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000229" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1113" name="ForEach_SafeWithCommandBuffer" fullname="EndFrame.Core.Tests.CommandBufferTests.ForEach_SafeWithCommandBuffer" methodname="ForEach_SafeWithCommandBuffer" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="1847671652" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000260" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1105" name="Playback_ConsecutiveSameSignature_ResolvesEntireBatch" fullname="EndFrame.Core.Tests.CommandBufferTests.Playback_ConsecutiveSameSignature_ResolvesEntireBatch" methodname="Playback_ConsecutiveSameSignature_ResolvesEntireBatch" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="1571235702" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000281" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1107" name="Playback_DifferentSignature_BreaksCreateBatch" fullname="EndFrame.Core.Tests.CommandBufferTests.Playback_DifferentSignature_BreaksCreateBatch" methodname="Playback_DifferentSignature_BreaksCreateBatch" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="504023500" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000661" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1106" name="Playback_NonCreateCommand_BreaksCreateBatch" fullname="EndFrame.Core.Tests.CommandBufferTests.Playback_NonCreateCommand_BreaksCreateBatch" methodname="Playback_NonCreateCommand_BreaksCreateBatch" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="1523075108" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000284" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1104" name="Playback_OrderIsPreserved" fullname="EndFrame.Core.Tests.CommandBufferTests.Playback_OrderIsPreserved" methodname="Playback_OrderIsPreserved" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="490839501" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000243" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1102" name="RemoveComponent_Playback" fullname="EndFrame.Core.Tests.CommandBufferTests.RemoveComponent_Playback" methodname="RemoveComponent_Playback" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="123948628" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000675" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1103" name="SetComponent_Playback" fullname="EndFrame.Core.Tests.CommandBufferTests.SetComponent_Playback" methodname="SetComponent_Playback" classname="EndFrame.Core.Tests.CommandBufferTests" runstate="Runnable" seed="1162464786" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000212" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1114" name="ComponentTypeTests" fullname="EndFrame.Core.Tests.ComponentTypeTests" classname="EndFrame.Core.Tests.ComponentTypeTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.005628" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1120" name="ComponentInfo_Equality" fullname="EndFrame.Core.Tests.ComponentTypeTests.ComponentInfo_Equality" methodname="ComponentInfo_Equality" classname="EndFrame.Core.Tests.ComponentTypeTests" runstate="Runnable" seed="20184904" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000228" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1119" name="GetInfo_ThrowsForUnregisteredType" fullname="EndFrame.Core.Tests.ComponentTypeTests.GetInfo_ThrowsForUnregisteredType" methodname="GetInfo_ThrowsForUnregisteredType" classname="EndFrame.Core.Tests.ComponentTypeTests" runstate="Runnable" seed="595318837" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000418" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1117" name="Of_CachesSizeAndAlignment" fullname="EndFrame.Core.Tests.ComponentTypeTests.Of_CachesSizeAndAlignment" methodname="Of_CachesSizeAndAlignment" classname="EndFrame.Core.Tests.ComponentTypeTests" runstate="Runnable" seed="105102859" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000126" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1116" name="Of_ReturnsDifferentIdForDifferentTypes" fullname="EndFrame.Core.Tests.ComponentTypeTests.Of_ReturnsDifferentIdForDifferentTypes" methodname="Of_ReturnsDifferentIdForDifferentTypes" classname="EndFrame.Core.Tests.ComponentTypeTests" runstate="Runnable" seed="16694012" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000117" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1115" name="Of_ReturnsSameIdForSameType" fullname="EndFrame.Core.Tests.ComponentTypeTests.Of_ReturnsSameIdForSameType" methodname="Of_ReturnsSameIdForSameType" classname="EndFrame.Core.Tests.ComponentTypeTests" runstate="Runnable" seed="988191168" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000100" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1118" name="Of_ZeroSizeStruct" fullname="EndFrame.Core.Tests.ComponentTypeTests.Of_ZeroSizeStruct" methodname="Of_ZeroSizeStruct" classname="EndFrame.Core.Tests.ComponentTypeTests" runstate="Runnable" seed="1052860941" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000094" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1121" name="EntityIdPoolTests" fullname="EndFrame.Core.Tests.EntityIdPoolTests" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.007751" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1129" name="AliveCount_TracksCorrectly" fullname="EndFrame.Core.Tests.EntityIdPoolTests.AliveCount_TracksCorrectly" methodname="AliveCount_TracksCorrectly" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="1046957426" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000382" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1132" name="GetRequiredCapacityAfterRent_AccountsForFreeIds" fullname="EndFrame.Core.Tests.EntityIdPoolTests.GetRequiredCapacityAfterRent_AccountsForFreeIds" methodname="GetRequiredCapacityAfterRent_AccountsForFreeIds" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="1028236409" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000393" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1126" name="IsAlive_DestroyedEntity" fullname="EndFrame.Core.Tests.EntityIdPoolTests.IsAlive_DestroyedEntity" methodname="IsAlive_DestroyedEntity" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="1510003314" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000211" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1128" name="IsAlive_NullEntity" fullname="EndFrame.Core.Tests.EntityIdPoolTests.IsAlive_NullEntity" methodname="IsAlive_NullEntity" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="847616049" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000109" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1127" name="IsAlive_ReusedSlot" fullname="EndFrame.Core.Tests.EntityIdPoolTests.IsAlive_ReusedSlot" methodname="IsAlive_ReusedSlot" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="907812593" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000266" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1125" name="IsAlive_ValidEntity" fullname="EndFrame.Core.Tests.EntityIdPoolTests.IsAlive_ValidEntity" methodname="IsAlive_ValidEntity" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="1039953277" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000173" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1131" name="Rent_AutoExpandsCapacity" fullname="EndFrame.Core.Tests.EntityIdPoolTests.Rent_AutoExpandsCapacity" methodname="Rent_AutoExpandsCapacity" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="952760751" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000329" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1123" name="Rent_InitialVersionIsZero" fullname="EndFrame.Core.Tests.EntityIdPoolTests.Rent_InitialVersionIsZero" methodname="Rent_InitialVersionIsZero" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="1995711860" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000124" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1130" name="Rent_RecycleOrder_LIFO" fullname="EndFrame.Core.Tests.EntityIdPoolTests.Rent_RecycleOrder_LIFO" methodname="Rent_RecycleOrder_LIFO" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="1949434349" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000369" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1122" name="Rent_ReturnsSequentialIds" fullname="EndFrame.Core.Tests.EntityIdPoolTests.Rent_ReturnsSequentialIds" methodname="Rent_ReturnsSequentialIds" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="679000271" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000300" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1124" name="Return_IncrementsVersion" fullname="EndFrame.Core.Tests.EntityIdPoolTests.Return_IncrementsVersion" methodname="Return_IncrementsVersion" classname="EndFrame.Core.Tests.EntityIdPoolTests" runstate="Runnable" seed="1430045260" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000210" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1133" name="EntityTests" fullname="EndFrame.Core.Tests.EntityTests" classname="EndFrame.Core.Tests.EntityTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.009083" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1142" name="CanBeUsedAsDictionaryKey" fullname="EndFrame.Core.Tests.EntityTests.CanBeUsedAsDictionaryKey" methodname="CanBeUsedAsDictionaryKey" classname="EndFrame.Core.Tests.EntityTests" runstate="Runnable" seed="976502881" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.002149" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1134" name="Constructor_SetsFields" fullname="EndFrame.Core.Tests.EntityTests.Constructor_SetsFields" methodname="Constructor_SetsFields" classname="EndFrame.Core.Tests.EntityTests" runstate="Runnable" seed="677502388" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000298" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1140" name="Equality_DifferentId" fullname="EndFrame.Core.Tests.EntityTests.Equality_DifferentId" methodname="Equality_DifferentId" classname="EndFrame.Core.Tests.EntityTests" runstate="Runnable" seed="1610614744" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000160" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1139" name="Equality_DifferentVersion" fullname="EndFrame.Core.Tests.EntityTests.Equality_DifferentVersion" methodname="Equality_DifferentVersion" classname="EndFrame.Core.Tests.EntityTests" runstate="Runnable" seed="214003321" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000143" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1138" name="Equality_SameIdAndVersion" fullname="EndFrame.Core.Tests.EntityTests.Equality_SameIdAndVersion" methodname="Equality_SameIdAndVersion" classname="EndFrame.Core.Tests.EntityTests" runstate="Runnable" seed="1336326349" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000188" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1136" name="IsNull_NegativeId" fullname="EndFrame.Core.Tests.EntityTests.IsNull_NegativeId" methodname="IsNull_NegativeId" classname="EndFrame.Core.Tests.EntityTests" runstate="Runnable" seed="480664981" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000089" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1137" name="IsNull_ValidEntity" fullname="EndFrame.Core.Tests.EntityTests.IsNull_ValidEntity" methodname="IsNull_ValidEntity" classname="EndFrame.Core.Tests.EntityTests" runstate="Runnable" seed="220642202" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000085" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1135" name="Null_IsInvalid" fullname="EndFrame.Core.Tests.EntityTests.Null_IsInvalid" methodname="Null_IsInvalid" classname="EndFrame.Core.Tests.EntityTests" runstate="Runnable" seed="1647947096" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000176" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1141" name="ToString_Format" fullname="EndFrame.Core.Tests.EntityTests.ToString_Format" methodname="ToString_Format" classname="EndFrame.Core.Tests.EntityTests" runstate="Runnable" seed="1419867407" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000270" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1143" name="PoolAllocatorTests" fullname="EndFrame.Core.Tests.PoolAllocatorTests" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.010406" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1152" name="AutoExpand_FreeList" fullname="EndFrame.Core.Tests.PoolAllocatorTests.AutoExpand_FreeList" methodname="AutoExpand_FreeList" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="1193855437" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000460" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1151" name="Dispose_CanBeCalledMultipleTimes" fullname="EndFrame.Core.Tests.PoolAllocatorTests.Dispose_CanBeCalledMultipleTimes" methodname="Dispose_CanBeCalledMultipleTimes" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="1059675613" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000241" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1150" name="Dispose_FreesAllMemory" fullname="EndFrame.Core.Tests.PoolAllocatorTests.Dispose_FreesAllMemory" methodname="Dispose_FreesAllMemory" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="115272093" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000610" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1148" name="FreeCount_TracksCorrectly" fullname="EndFrame.Core.Tests.PoolAllocatorTests.FreeCount_TracksCorrectly" methodname="FreeCount_TracksCorrectly" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="2068508791" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000391" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1153" name="Rent_ClearsMemory" fullname="EndFrame.Core.Tests.PoolAllocatorTests.Rent_ClearsMemory" methodname="Rent_ClearsMemory" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="931363775" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000806" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1147" name="Rent_MultipleBlocks_AreDifferent" fullname="EndFrame.Core.Tests.PoolAllocatorTests.Rent_MultipleBlocks_AreDifferent" methodname="Rent_MultipleBlocks_AreDifferent" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="2081680847" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000312" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1146" name="Rent_Return_Rent_ReusesBlock" fullname="EndFrame.Core.Tests.PoolAllocatorTests.Rent_Return_Rent_ReusesBlock" methodname="Rent_Return_Rent_ReusesBlock" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="53257290" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000324" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1145" name="Rent_ReturnsBlockOfCorrectSize" fullname="EndFrame.Core.Tests.PoolAllocatorTests.Rent_ReturnsBlockOfCorrectSize" methodname="Rent_ReturnsBlockOfCorrectSize" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="4592545" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000152" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1144" name="Rent_ReturnsNonNullPointer" fullname="EndFrame.Core.Tests.PoolAllocatorTests.Rent_ReturnsNonNullPointer" methodname="Rent_ReturnsNonNullPointer" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="593835682" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000213" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1154" name="Rent_ReusedBlock_ClearsMemory" fullname="EndFrame.Core.Tests.PoolAllocatorTests.Rent_ReusedBlock_ClearsMemory" methodname="Rent_ReusedBlock_ClearsMemory" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="767502309" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.001184" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1149" name="TotalAllocated_TracksNewAllocationsOnly" fullname="EndFrame.Core.Tests.PoolAllocatorTests.TotalAllocated_TracksNewAllocationsOnly" methodname="TotalAllocated_TracksNewAllocationsOnly" classname="EndFrame.Core.Tests.PoolAllocatorTests" runstate="Runnable" seed="714643699" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000397" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1155" name="QueryTests" fullname="EndFrame.Core.Tests.QueryTests" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.013483" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1169" name="CachedQuery_DiscoversArchetypesCreatedAfterInitialRefresh" fullname="EndFrame.Core.Tests.QueryTests.CachedQuery_DiscoversArchetypesCreatedAfterInitialRefresh" methodname="CachedQuery_DiscoversArchetypesCreatedAfterInitialRefresh" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="884654320" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000461" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1171" name="CachedQuery_RebuildsMatchesWhenConditionChanges" fullname="EndFrame.Core.Tests.QueryTests.CachedQuery_RebuildsMatchesWhenConditionChanges" methodname="CachedQuery_RebuildsMatchesWhenConditionChanges" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="1946535783" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000235" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1172" name="CachedQuery_RebuildsMatchesWhenWithoutConditionChanges" fullname="EndFrame.Core.Tests.QueryTests.CachedQuery_RebuildsMatchesWhenWithoutConditionChanges" methodname="CachedQuery_RebuildsMatchesWhenWithoutConditionChanges" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="1679812694" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000282" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1170" name="CachedQuery_TracksEntitiesAddedToExistingArchetype" fullname="EndFrame.Core.Tests.QueryTests.CachedQuery_TracksEntitiesAddedToExistingArchetype" methodname="CachedQuery_TracksEntitiesAddedToExistingArchetype" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="407008975" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000169" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1161" name="Count_ReturnsCorrectNumber" fullname="EndFrame.Core.Tests.QueryTests.Count_ReturnsCorrectNumber" methodname="Count_ReturnsCorrectNumber" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="1143209659" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000165" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1162" name="ForEach_EmptyResult" fullname="EndFrame.Core.Tests.QueryTests.ForEach_EmptyResult" methodname="ForEach_EmptyResult" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="1186407615" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000155" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1164" name="ForEach_ModifiesComponentInPlace" fullname="EndFrame.Core.Tests.QueryTests.ForEach_ModifiesComponentInPlace" methodname="ForEach_ModifiesComponentInPlace" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="454357586" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000552" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1163" name="ForEach_MultipleArchetypesMatch" fullname="EndFrame.Core.Tests.QueryTests.ForEach_MultipleArchetypesMatch" methodname="ForEach_MultipleArchetypesMatch" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="1687684115" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000271" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1156" name="ForEach_SingleComponent" fullname="EndFrame.Core.Tests.QueryTests.ForEach_SingleComponent" methodname="ForEach_SingleComponent" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="712622409" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000235" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1158" name="ForEach_ThreeComponents" fullname="EndFrame.Core.Tests.QueryTests.ForEach_ThreeComponents" methodname="ForEach_ThreeComponents" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="1731935965" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000294" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1157" name="ForEach_TwoComponents" fullname="EndFrame.Core.Tests.QueryTests.ForEach_TwoComponents" methodname="ForEach_TwoComponents" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="153568883" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000247" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1159" name="ForEach_WithEntity" fullname="EndFrame.Core.Tests.QueryTests.ForEach_WithEntity" methodname="ForEach_WithEntity" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="1067131553" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000239" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1165" name="StructForEach_SingleComponent_PreservesActionState" fullname="EndFrame.Core.Tests.QueryTests.StructForEach_SingleComponent_PreservesActionState" methodname="StructForEach_SingleComponent_PreservesActionState" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="57866701" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000428" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1167" name="StructForEach_ThreeAndFourComponentOverloads" fullname="EndFrame.Core.Tests.QueryTests.StructForEach_ThreeAndFourComponentOverloads" methodname="StructForEach_ThreeAndFourComponentOverloads" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="161891517" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.002115" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1166" name="StructForEach_TwoComponents_ModifiesComponents" fullname="EndFrame.Core.Tests.QueryTests.StructForEach_TwoComponents_ModifiesComponents" methodname="StructForEach_TwoComponents_ModifiesComponents" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="1374373801" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000452" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1168" name="StructForEachEntity_ReceivesEntity" fullname="EndFrame.Core.Tests.QueryTests.StructForEachEntity_ReceivesEntity" methodname="StructForEachEntity_ReceivesEntity" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="241896654" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000413" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1160" name="Without_ExcludesMatching" fullname="EndFrame.Core.Tests.QueryTests.Without_ExcludesMatching" methodname="Without_ExcludesMatching" classname="EndFrame.Core.Tests.QueryTests" runstate="Runnable" seed="175859662" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000274" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1173" name="SystemBaseTests" fullname="EndFrame.Core.Tests.SystemBaseTests" classname="EndFrame.Core.Tests.SystemBaseTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.006061" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1174" name="AddSystem_CallsOnCreate" fullname="EndFrame.Core.Tests.SystemBaseTests.AddSystem_CallsOnCreate" methodname="AddSystem_CallsOnCreate" classname="EndFrame.Core.Tests.SystemBaseTests" runstate="Runnable" seed="1212037149" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000281" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1176" name="Dispose_CallsOnDestroy" fullname="EndFrame.Core.Tests.SystemBaseTests.Dispose_CallsOnDestroy" methodname="Dispose_CallsOnDestroy" classname="EndFrame.Core.Tests.SystemBaseTests" runstate="Runnable" seed="2072097981" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000138" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1178" name="MovementSystem_UpdatesPositions" fullname="EndFrame.Core.Tests.SystemBaseTests.MovementSystem_UpdatesPositions" methodname="MovementSystem_UpdatesPositions" classname="EndFrame.Core.Tests.SystemBaseTests" runstate="Runnable" seed="1535733340" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000318" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1177" name="MultipleSystems_ExecuteInOrder" fullname="EndFrame.Core.Tests.SystemBaseTests.MultipleSystems_ExecuteInOrder" methodname="MultipleSystems_ExecuteInOrder" classname="EndFrame.Core.Tests.SystemBaseTests" runstate="Runnable" seed="919067312" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000236" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1179" name="System_IgnoresNonMatchingEntities" fullname="EndFrame.Core.Tests.SystemBaseTests.System_IgnoresNonMatchingEntities" methodname="System_IgnoresNonMatchingEntities" classname="EndFrame.Core.Tests.SystemBaseTests" runstate="Runnable" seed="1100585976" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000187" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1175" name="Update_CallsOnUpdate" fullname="EndFrame.Core.Tests.SystemBaseTests.Update_CallsOnUpdate" methodname="Update_CallsOnUpdate" classname="EndFrame.Core.Tests.SystemBaseTests" runstate="Runnable" seed="2143557958" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000139" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1180" name="WorldTests" fullname="EndFrame.Core.Tests.WorldTests" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" testcasecount="21" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.014357" total="21" passed="21" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1193" name="AddComponent_AlreadyHas_SetsValue" fullname="EndFrame.Core.Tests.WorldTests.AddComponent_AlreadyHas_SetsValue" methodname="AddComponent_AlreadyHas_SetsValue" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="575197334" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000752" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1192" name="AddComponent_TransitionsArchetype" fullname="EndFrame.Core.Tests.WorldTests.AddComponent_TransitionsArchetype" methodname="AddComponent_TransitionsArchetype" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="598624482" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000861" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1200" name="ArchetypeCount_TracksUniqueArchetypes" fullname="EndFrame.Core.Tests.WorldTests.ArchetypeCount_TracksUniqueArchetypes" methodname="ArchetypeCount_TracksUniqueArchetypes" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1113030364" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000188" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1201" name="ArchetypeTransition_CachesInGraph" fullname="EndFrame.Core.Tests.WorldTests.ArchetypeTransition_CachesInGraph" methodname="ArchetypeTransition_CachesInGraph" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1177309426" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000186" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1199" name="CreateEntities_ReusedIds_DoesNotExpandEntityInfoCapacity" fullname="EndFrame.Core.Tests.WorldTests.CreateEntities_ReusedIds_DoesNotExpandEntityInfoCapacity" methodname="CreateEntities_ReusedIds_DoesNotExpandEntityInfoCapacity" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1387541300" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000249" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1182" name="CreateEntity_NoComponents" fullname="EndFrame.Core.Tests.WorldTests.CreateEntity_NoComponents" methodname="CreateEntity_NoComponents" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1417649094" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000159" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1181" name="CreateEntity_ReturnsValidEntity" fullname="EndFrame.Core.Tests.WorldTests.CreateEntity_ReturnsValidEntity" methodname="CreateEntity_ReturnsValidEntity" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="673507930" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000215" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1186" name="DestroyEntity_InvalidatesPreviousHandle" fullname="EndFrame.Core.Tests.WorldTests.DestroyEntity_InvalidatesPreviousHandle" methodname="DestroyEntity_InvalidatesPreviousHandle" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="247742554" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000253" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1183" name="DestroyEntity_RemovesFromWorld" fullname="EndFrame.Core.Tests.WorldTests.DestroyEntity_RemovesFromWorld" methodname="DestroyEntity_RemovesFromWorld" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1592517306" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000208" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1197" name="DestroyEntity_SwapBack_PreservesOthers" fullname="EndFrame.Core.Tests.WorldTests.DestroyEntity_SwapBack_PreservesOthers" methodname="DestroyEntity_SwapBack_PreservesOthers" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1816784437" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000224" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1188" name="GetComponent_ByRef_ModifiesInPlace" fullname="EndFrame.Core.Tests.WorldTests.GetComponent_ByRef_ModifiesInPlace" methodname="GetComponent_ByRef_ModifiesInPlace" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="565346269" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000161" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1187" name="GetSetComponent" fullname="EndFrame.Core.Tests.WorldTests.GetSetComponent" methodname="GetSetComponent" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1985065760" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000196" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1191" name="HasComponent_DeadEntity" fullname="EndFrame.Core.Tests.WorldTests.HasComponent_DeadEntity" methodname="HasComponent_DeadEntity" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1988843086" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000218" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1190" name="HasComponent_False" fullname="EndFrame.Core.Tests.WorldTests.HasComponent_False" methodname="HasComponent_False" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1686410664" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000210" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1189" name="HasComponent_True" fullname="EndFrame.Core.Tests.WorldTests.HasComponent_True" methodname="HasComponent_True" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1999503717" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000209" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1198" name="MassCreateAndDestroy" fullname="EndFrame.Core.Tests.WorldTests.MassCreateAndDestroy" methodname="MassCreateAndDestroy" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="978125527" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000683" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1196" name="MultipleEntities_SameArchetype" fullname="EndFrame.Core.Tests.WorldTests.MultipleEntities_SameArchetype" methodname="MultipleEntities_SameArchetype" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1893860132" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000468" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1195" name="RemoveComponent_NotHaving_Throws" fullname="EndFrame.Core.Tests.WorldTests.RemoveComponent_NotHaving_Throws" methodname="RemoveComponent_NotHaving_Throws" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="912761708" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000560" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1194" name="RemoveComponent_TransitionsArchetype" fullname="EndFrame.Core.Tests.WorldTests.RemoveComponent_TransitionsArchetype" methodname="RemoveComponent_TransitionsArchetype" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1867907983" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000407" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1184" name="ReusedPartialChunkSlot_ClearsPreviousComponentValue" fullname="EndFrame.Core.Tests.WorldTests.ReusedPartialChunkSlot_ClearsPreviousComponentValue" methodname="ReusedPartialChunkSlot_ClearsPreviousComponentValue" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1009367866" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000488" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1185" name="ReusedPoolBlock_ClearsPreviousComponentValue" fullname="EndFrame.Core.Tests.WorldTests.ReusedPoolBlock_ClearsPreviousComponentValue" methodname="ReusedPoolBlock_ClearsPreviousComponentValue" classname="EndFrame.Core.Tests.WorldTests" runstate="Runnable" seed="1591806663" result="Passed" start-time="2026-07-16 12:28:18Z" end-time="2026-07-16 12:28:18Z" duration="0.000231" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/hy/AppData/LocalLow/DefaultCompany/EndFrame\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

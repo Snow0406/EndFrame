@@ -1,0 +1,19 @@
+{
+    "name": "EndFrame.Samples.BounceBenchmark.Editor",
+    "rootNamespace": "EndFrame.Samples.BounceBenchmark.Editor",
+    "references": [
+        "EndFrame.Samples.BounceBenchmark",
+        "EndFrame.Core"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

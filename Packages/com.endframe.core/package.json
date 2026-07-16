@@ -1,0 +1,34 @@
+{
+  "name": "com.endframe.core",
+  "version": "0.1.0",
+  "displayName": "EndFrame Core",
+  "description": "High-performance archetype ECS for Unity with bundled BurstForEach source generation.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "documentationUrl": "https://github.com/Snow0406/EndFrame#readme",
+  "changelogUrl": "https://github.com/Snow0406/EndFrame/blob/main/Packages/com.endframe.core/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Snow0406/EndFrame/blob/main/Packages/com.endframe.core/LICENSE.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Snow0406/EndFrame.git"
+  },
+  "keywords": [
+    "ecs",
+    "entity",
+    "component",
+    "system",
+    "performance",
+    "data-oriented",
+    "burst",
+    "source-generator",
+    "codegen"
+  ],
+  "author": {
+    "name": "EndFrame"
+  },
+  "dependencies": {
+    "com.unity.collections": "2.5.1",
+    "com.unity.mathematics": "1.3.2",
+    "com.unity.burst": "1.8.18"
+  }
+}
