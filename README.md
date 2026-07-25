@@ -82,16 +82,10 @@ public struct Velocity
 using EndFrame.Core.ECS;
 using UnityEngine;
 
-public sealed class MovementSystem : SystemBase
+public sealed partial class MovementSystem : SystemBase
 {
+    [Query(typeof(Position), typeof(Velocity))]
     private QueryBuilder _query;
-
-    public override void OnCreate(World world)
-    {
-        _query = world.CreateQuery()
-            .With<Position>()
-            .With<Velocity>();
-    }
 
     public override void OnUpdate(World world)
     {
@@ -104,6 +98,8 @@ public sealed class MovementSystem : SystemBase
     }
 }
 ```
+
+`[Query(typeof(...))]` generates the same query initialization code as a manual `OnCreate` at compile time. It uses neither reflection nor per-frame query construction. Specify exclusions with `Without = new[] { typeof(Frozen) }`. A system using this attribute must be `partial` and cannot also declare its own `OnCreate`.
 
 ### 3. Create and update a world
 
@@ -136,14 +132,8 @@ using UnityEngine;
 
 public sealed partial class BurstMovementSystem : SystemBase
 {
+    [Query(typeof(Position), typeof(Velocity))]
     private QueryBuilder _query;
-
-    public override void OnCreate(World world)
-    {
-        _query = world.CreateQuery()
-            .With<Position>()
-            .With<Velocity>();
-    }
 
     public override void OnUpdate(World world)
     {

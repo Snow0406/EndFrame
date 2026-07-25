@@ -14,3 +14,9 @@ All notable changes to EndFrame Core are documented in this file.
 - Batch entity creation and low-level Burst chunk descriptor APIs.
 - Source-generated `BurstForEach` and `BurstForEachParallel` iteration.
 - Runtime correctness tests.
+
+## [0.2.0] = Unreleased
+
+### Added
+
+- Source-generated `[Query(typeof(...))]` system fields with optional `Without` filters, removing query-only `OnCreate` boilerplate without runtime reflection.

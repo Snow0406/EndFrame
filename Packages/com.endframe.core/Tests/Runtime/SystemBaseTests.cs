@@ -34,6 +34,23 @@ namespace EndFrame.Core.Tests
         }
     }
 
+    public sealed partial class AttributeQuerySystem : SystemBase
+    {
+        [Query(
+            typeof(Position),
+            typeof(Velocity),
+            Without = new[] { typeof(Health) })]
+        private QueryBuilder _moving;
+
+        [Query(typeof(Health))]
+        private QueryBuilder _healthy;
+
+        public int MovingCount => _moving.Count();
+        public int HealthyCount => _healthy.Count();
+
+        public override void OnUpdate(World world) { }
+    }
+
     [TestFixture]
     public class SystemBaseTests
     {
@@ -85,6 +102,24 @@ namespace EndFrame.Core.Tests
             _world.Update();
             Assert.AreEqual(1, moveSys.UpdateCount);
             Assert.AreEqual(1, healthSys.UpdateCount);
+        }
+
+        [Test]
+        public void QueryAttribute_InitializesWithAndWithoutFilters()
+        {
+            _world.CreateEntity(
+                ComponentType.Of<Position>(),
+                ComponentType.Of<Velocity>());
+            _world.CreateEntity(
+                ComponentType.Of<Position>(),
+                ComponentType.Of<Velocity>(),
+                ComponentType.Of<Health>());
+            _world.CreateEntity(ComponentType.Of<Health>());
+
+            var system = _world.AddSystem<AttributeQuerySystem>();
+
+            Assert.AreEqual(1, system.MovingCount);
+            Assert.AreEqual(2, system.HealthyCount);
         }
 
         [Test]

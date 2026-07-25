@@ -1,6 +1,6 @@
 {
   "name": "com.endframe.core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "displayName": "EndFrame Core",
   "description": "High-performance archetype ECS for Unity with bundled BurstForEach source generation.",
   "unity": "6000.0",

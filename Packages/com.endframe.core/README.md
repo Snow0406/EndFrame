@@ -65,6 +65,26 @@ public static class Example
 
 `BurstForEach` and `BurstForEachParallel` are available for compatible inline lambdas inside a `partial` `SystemBase` implementation. The bundled Analyzer DLL generates the Burst kernels automatically.
 
+System queries can be initialized without a manual `OnCreate`:
+
+```csharp
+public sealed partial class MovementSystem : SystemBase
+{
+    [Query(typeof(Position), typeof(Velocity))]
+    private QueryBuilder _moving;
+
+    public override void OnUpdate(World world)
+    {
+        _moving.ForEach((ref Position position, ref Velocity velocity) =>
+        {
+            position.Value += velocity.Value;
+        });
+    }
+}
+```
+
+`QueryAttribute` emits the same direct `CreateQuery().With<T>().Without<T>()` chain as a manual `OnCreate`; it performs no runtime reflection. Add exclusions with `Without = new[] { typeof(Disabled) }`. The containing system must be `partial` and must not declare another `OnCreate`.
+
 ## Benchmarks
 
 The following results are medians from the Unity Performance Test Framework. Lower is better.

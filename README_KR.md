@@ -84,16 +84,10 @@ public struct Velocity
 using EndFrame.Core.ECS;
 using UnityEngine;
 
-public sealed class MovementSystem : SystemBase
+public sealed partial class MovementSystem : SystemBase
 {
+    [Query(typeof(Position), typeof(Velocity))]
     private QueryBuilder _query;
-
-    public override void OnCreate(World world)
-    {
-        _query = world.CreateQuery()
-            .With<Position>()
-            .With<Velocity>();
-    }
 
     public override void OnUpdate(World world)
     {
@@ -106,6 +100,8 @@ public sealed class MovementSystem : SystemBase
     }
 }
 ```
+
+`[Query(typeof(...))]`는 기존 수동 `OnCreate`와 동일한 쿼리 초기화 코드를 컴파일 타임에 생성합니다. 리플렉션이나 프레임별 쿼리 생성은 사용하지 않습니다. 제외 필터는 `Without = new[] { typeof(Frozen) }`으로 지정할 수 있습니다. 이 속성을 사용하는 시스템은 `partial`이어야 하며 별도의 `OnCreate`를 함께 선언할 수 없습니다.
 
 ### 3. World 생성 및 업데이트
 
@@ -138,14 +134,8 @@ using UnityEngine;
 
 public sealed partial class BurstMovementSystem : SystemBase
 {
+    [Query(typeof(Position), typeof(Velocity))]
     private QueryBuilder _query;
-
-    public override void OnCreate(World world)
-    {
-        _query = world.CreateQuery()
-            .With<Position>()
-            .With<Velocity>();
-    }
 
     public override void OnUpdate(World world)
     {
